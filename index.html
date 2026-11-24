@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
+<meta name="color-scheme" content="dark" />
 <meta name="description" content="Dheemahi Therapy and Schooling Academy, Raichur — under Tungabhadra Educational Trust. Inclusive schooling, special education, occupational, speech, physio and behaviour therapy with personalised learning. Admissions open 2026–27." />
 <title>Dheemahi Therapy and Schooling Academy — Empowering Abilities, Enriching Lives | Raichur</title>
 <link rel="icon" type="image/jpeg" href="assets/img-01.jpg" />
@@ -32,7 +32,7 @@ a{color:var(--teal)}
 h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.18;margin:0;color:var(--ink);font-weight:600;overflow-wrap:break-word}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 section{padding:88px 0}
-.btn,.nav a,.kicker,.chip,.adm-badge,.lang-btn,.link-btn,.field label,.gal-filters button,.sample-tag,.brand-sub,.mobile-nav a,.scroll-hint a,.form-note,.contact-line,.actionbar a{font-family:"Nunito","Noto Sans Kannada",system-ui,sans-serif}
+.btn,.nav a,.kicker,.chip,.adm-badge,.lang-btn,.link-btn,.field label,.gal-filters button,.sample-tag,.brand-sub,.mobile-nav a,.form-note,.contact-line,.actionbar a{font-family:"Nunito","Noto Sans Kannada",system-ui,sans-serif}
 .field input,.field select,.field textarea{font-family:"Nunito","Noto Sans Kannada",system-ui,sans-serif}
 button,select,summary,input,textarea{font:inherit}
 :focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
@@ -113,11 +113,6 @@ html[lang="kn"] h1,html[lang="kn"] h2,html[lang="kn"] h3,html[lang="kn"] .brand-
 .hero-logo-name{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(1.35rem,3vw,1.9rem);color:var(--navy);margin:20px 0 0;letter-spacing:.02em}
 .hero-logo-tag{color:var(--amber-dark);font-weight:800;margin:4px 0 0;font-size:1.02rem}
 .tree{flex:0 0 54px}
-.scroll-hint{display:flex;justify-content:center;margin-top:44px;position:relative;z-index:1}
-.scroll-hint a{color:var(--ink2);text-decoration:none;font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;display:grid;justify-items:center;gap:8px}
-.scroll-hint .mouse{width:24px;height:38px;border:2px solid var(--ink2);border-radius:14px;display:flex;justify-content:center;padding-top:7px}
-.scroll-hint .mouse::after{content:"";width:5px;height:8px;border-radius:3px;background:var(--amber);animation:drop 1.8s infinite}
-@keyframes drop{0%{transform:translateY(0);opacity:1}70%{transform:translateY(10px);opacity:0}100%{opacity:0}}
 @media(max-width:920px){.hero-grid{grid-template-columns:1fr}}
 
 /* section heads */
@@ -748,6 +743,797 @@ h1,h2,h3{color:var(--ink)}
   .nav a:not(.btn):hover,.nav a.btn-gold:hover{transform:none}
 }
 </style>
+<style id="midnight-glass-theme">
+/* ============================================================
+   PREMIUM MIDNIGHT GLASSMORPHISM — vibrant dark theme.
+   Palette: bg #101C2C · section #172A3A · glass rgba(255,255,255,.07)
+   primary #7555D9 · secondary #38C6D9 · highlight #FFB86B · text #F5F5FA.
+   Restyle only — every word, photo, video and control is unchanged.
+   ============================================================ */
+:root{
+  color-scheme:dark !important;
+  --teal:#38C6D9; --teal-dark:#8FE8F5; --navy:#DCE9FF; --gold:#FFB86B; --cream:#172A3A; --cream2:#1D3448;
+  --amber:#FFB86B; --amber-dark:#FFCF99; --mint:rgba(56,198,217,.28); --white:#F5F5FA;
+  --bg:#101C2C; --bg2:rgba(23,42,58,.88); --surface:rgba(255,255,255,.07); --ink:#F5F5FA; --ink2:#C7D2E4;
+  --line:rgba(56,198,217,.30); --glass:rgba(255,255,255,.07); --glass-brd:rgba(56,198,217,.45); --brd:rgba(117,85,217,.45);
+  --grad:linear-gradient(120deg,#7555D9 0%,#4E6FD9 58%,#38C6D9 125%);
+  --shadow:0 18px 38px -16px rgba(0,0,0,.6),0 0 0 1px rgba(117,85,217,.14),inset 0 1px 0 rgba(255,255,255,.14);
+  --card-shadow:0 24px 48px -20px rgba(0,0,0,.62),0 10px 24px -12px rgba(117,85,217,.28),inset 0 1px 0 rgba(255,255,255,.13),inset 0 0 0 1px rgba(255,255,255,.06);
+  --card-shadow-hover:0 32px 60px -22px rgba(0,0,0,.68),0 14px 30px -10px rgba(56,198,217,.35),0 0 22px -6px rgba(117,85,217,.45),inset 0 1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(56,198,217,.25);
+  --glass-fill:linear-gradient(160deg,rgba(255,255,255,.12) 0%,rgba(255,255,255,.06) 46%,rgba(255,255,255,.03) 100%);
+  --glass-edge:rgba(255,255,255,.16);
+  --glass-shadow:var(--card-shadow);
+  --glass-shadow-hover:var(--card-shadow-hover);
+  --wa:#1FA855;
+  --pink:#FF8AC2; --pink-d:#FFB1D6; --purple:#9D7BFF; --orange:#FFB86B; --sky:#38C6D9; --leaf:#4ADE80; --sun:#FFB86B; --coral:#FF8A7A; --grape:#E8ECF7;
+}
+html{color-scheme:dark !important;background:#101C2C}
+body{background-color:#101C2C;color:var(--ink);background-image:radial-gradient(900px 520px at 88% -120px,rgba(117,85,217,.34),rgba(117,85,217,0) 64%),radial-gradient(820px 500px at 4% 4%,rgba(56,198,217,.20),rgba(56,198,217,0) 62%),radial-gradient(760px 520px at 96% 46%,rgba(56,198,217,.13),rgba(56,198,217,0) 68%),radial-gradient(820px 540px at 6% 72%,rgba(117,85,217,.17),rgba(117,85,217,0) 68%),radial-gradient(900px 560px at 50% 116%,rgba(255,184,107,.11),rgba(255,184,107,0) 66%),linear-gradient(168deg,#131F31 0%,#101C2C 42%,#0D1826 100%)}
+body::before{background:radial-gradient(680px 380px at 82% 6%,rgba(117,85,217,.20),rgba(117,85,217,0) 64%),radial-gradient(620px 380px at 10% 30%,rgba(56,198,217,.12),rgba(56,198,217,0) 64%),radial-gradient(760px 460px at 55% 108%,rgba(255,184,107,.08),rgba(255,184,107,0) 66%)}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(420px 420px at 94% 64%,rgba(117,85,217,.13),rgba(117,85,217,0) 70%),radial-gradient(380px 380px at 2% 92%,rgba(56,198,217,.10),rgba(56,198,217,0) 70%)}
+::selection{background:#7555D9;color:#fff}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+a{color:var(--teal)}
+h1,h2,h3{color:var(--ink)}
+
+/* ---- glass surfaces ---- */
+.glass{background:var(--glass-fill);border:1px solid var(--glass-edge);box-shadow:var(--card-shadow);backdrop-filter:blur(18px) saturate(1.45);-webkit-backdrop-filter:blur(18px) saturate(1.45)}
+.hero-panel,.about-photo,.why-photo,.map-box,.pillars{background:linear-gradient(165deg,rgba(255,255,255,.11),rgba(255,255,255,.05) 55%,rgba(255,255,255,.03));border:1px solid var(--glass-edge);box-shadow:var(--card-shadow);backdrop-filter:blur(18px) saturate(1.45);-webkit-backdrop-filter:blur(18px) saturate(1.45)}
+@media(hover:hover) and (pointer:fine){.glass:hover{box-shadow:var(--card-shadow-hover);border-color:rgba(56,198,217,.38)}}
+.pillar + .pillar{border-left-color:rgba(255,255,255,.12)}
+.pillar b{color:var(--ink)}
+.pillar span{color:var(--ink2)}
+.pillar:nth-child(1) svg{stroke:#38C6D9}
+.pillar:nth-child(2) svg{stroke:#FFB86B}
+.pillar:nth-child(3) svg{stroke:#9D7BFF}
+.float-card b{color:var(--ink)}
+.float-card span{color:var(--ink2)}
+
+/* ---- splash ---- */
+.splash{background-image:radial-gradient(700px 420px at 85% -60px,rgba(117,85,217,.5),rgba(117,85,217,0) 62%),radial-gradient(640px 420px at 8% 108%,rgba(56,198,217,.32),rgba(56,198,217,0) 62%),linear-gradient(165deg,#172A3A 0%,#101C2C 58%,#0D1826 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 -60px 90px -50px rgba(0,0,0,.6)}
+.splash .s-name{color:var(--ink)}
+.splash .s-tag{color:var(--amber)}
+.splash img{border:4px solid rgba(255,255,255,.22);box-shadow:0 34px 64px -20px rgba(0,0,0,.65),0 0 44px -8px rgba(117,85,217,.55)}
+
+/* ---- top navigation ---- */
+.topbar{background:linear-gradient(180deg,rgba(23,42,58,.88),rgba(16,28,44,.78));backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border-bottom:1px solid rgba(117,85,217,.38);box-shadow:0 18px 36px -16px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.12)}
+.brand{color:var(--ink)}
+.brand-name{color:var(--ink)}
+.brand-sub{color:#9FB3CC}
+.brand-logo{border-color:rgba(56,198,217,.5);box-shadow:0 10px 22px -10px rgba(0,0,0,.6),0 0 16px -4px rgba(117,85,217,.5)}
+.nav a:not(.btn){color:#E8ECF7}
+.nav a:not(.btn):hover{background:rgba(255,255,255,.09);border-color:rgba(56,198,217,.4);color:#8FE8F5;box-shadow:0 10px 20px -10px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14)}
+.nav a:not(.btn):focus-visible{outline-color:var(--teal)}
+.nav a.btn-gold{background:linear-gradient(180deg,#FFCF99 0%,#FFB86B 45%,#FF9A5C 100%);border-color:#D97E36;color:#2A1503;box-shadow:0 14px 26px -10px rgba(255,154,92,.55),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 4px rgba(120,58,4,.3)}
+.nav a.btn-gold:hover{background:linear-gradient(180deg,#FFDCAE 0%,#FFB86B 45%,#FF9A5C 100%);color:#2A1503;box-shadow:0 20px 34px -12px rgba(255,154,92,.65),inset 0 1px 0 rgba(255,255,255,.8)}
+.nav a.btn-gold:focus-visible{outline-color:var(--teal)}
+.lang-switch{background:rgba(255,255,255,.07);border-color:rgba(56,198,217,.4);box-shadow:0 10px 22px -12px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4)}
+.lang-btn{color:#C7D2E4}
+.lang-btn:not(.active):hover{background:rgba(56,198,217,.16);color:#8FE8F5}
+.lang-btn.active{background:var(--grad);color:#fff;box-shadow:0 8px 16px -8px rgba(117,85,217,.7),inset 0 1px 0 rgba(255,255,255,.35)}
+.lang-btn:focus-visible{outline-color:var(--teal)}
+.menu-btn{background:rgba(255,255,255,.07);border-color:rgba(56,198,217,.4);color:var(--ink);box-shadow:0 10px 22px -12px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14)}
+.mobile-nav a{color:var(--ink);border-color:rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.04))}
+.mobile-nav a:hover{background:rgba(117,85,217,.28)}
+
+/* ---- buttons ---- */
+.btn{border-color:rgba(255,255,255,.18);transition:transform .18s ease,box-shadow .25s ease,background .25s ease,filter .25s ease}
+.btn-gold{background:linear-gradient(180deg,#FFCF99 0%,#FFB86B 45%,#FF9A5C 100%);border-color:#D97E36;color:#2A1503;box-shadow:0 14px 26px -10px rgba(255,154,92,.55),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 4px rgba(120,58,4,.3)}
+.btn-gold:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn-teal{background:var(--grad);border-color:rgba(56,198,217,.5);color:#fff;box-shadow:0 14px 28px -10px rgba(117,85,217,.65),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 4px rgba(10,20,60,.3)}
+.btn-teal:hover{transform:translateY(-2px)}
+.btn-therapy{background:var(--grad);border-color:rgba(56,198,217,.5);color:#fff;box-shadow:0 16px 30px -10px rgba(117,85,217,.7),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -2px 4px rgba(10,20,60,.3)}
+.btn-school{background:linear-gradient(120deg,#1F9DB8 0%,#4E6FD9 55%,#7555D9 125%);border-color:rgba(117,85,217,.55);color:#fff;box-shadow:0 16px 30px -10px rgba(56,198,217,.55),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -2px 4px rgba(10,30,60,.3)}
+.btn-therapy:hover,.btn-school:hover{transform:translateY(-2px)}
+.btn-wa{background:linear-gradient(180deg,#25BE62,#178A46);border-color:#0F6B33;color:#fff;box-shadow:0 12px 24px -10px rgba(31,168,85,.55),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -2px 4px rgba(6,60,28,.3)}
+.btn-ghost{background:rgba(255,255,255,.07);color:var(--ink);border:1.5px solid rgba(56,198,217,.55);box-shadow:0 8px 18px -12px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4)}
+.btn-ghost:hover{border-color:rgba(56,198,217,.85);color:#8FE8F5}
+
+/* ---- hero ---- */
+.hero{background:linear-gradient(180deg,rgba(23,42,58,.55) 0%,rgba(23,42,58,.18) 60%,rgba(16,28,44,0) 100%);border-bottom:1px solid rgba(117,85,217,.32)}
+.hero-logo img{border-color:rgba(255,255,255,.2);outline-color:rgba(56,198,217,.45);box-shadow:0 30px 58px -20px rgba(0,0,0,.65),0 0 54px -10px rgba(117,85,217,.55)}
+.hero-logo-name{color:var(--ink)}
+.hero-logo-tag{color:var(--amber)}
+.adm-badge{background:rgba(255,255,255,.07);color:var(--ink);border-color:rgba(255,184,107,.55);box-shadow:0 10px 22px -10px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4)}
+.adm-badge .dot{background:var(--amber);box-shadow:0 0 10px 2px rgba(255,184,107,.65)}
+.hero h1 em{background:linear-gradient(92deg,#B79CFF 0%,#38C6D9 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:var(--amber)}
+.hero p.lede{color:var(--ink2)}
+.chip{background:rgba(255,255,255,.07);border-color:rgba(56,198,217,.4);color:#8FE8F5;box-shadow:0 8px 18px -10px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4)}
+.hero-note .tree{stroke:#38C6D9}
+.hero-note b{color:var(--ink)}
+.hero-note span{color:var(--ink2)}
+.hero-slider{background:#0D1826;box-shadow:0 30px 60px -28px rgba(0,0,0,.7),0 18px 44px -18px rgba(117,85,217,.5)}
+.hs-slide{background:#0D1826}
+.hs-arrow{background:rgba(16,28,44,.72);border-color:rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(10px) saturate(1.4);-webkit-backdrop-filter:blur(10px) saturate(1.4)}
+.hs-arrow:hover{background:rgba(23,42,58,.92)}
+
+/* ---- bright action bar ---- */
+.action-hero{background:linear-gradient(90deg,#4B2FA6 0%,#7555D9 48%,#12748C 100%);box-shadow:0 22px 40px -20px rgba(117,85,217,.65),inset 0 1px 0 rgba(255,255,255,.3)}
+.ah-links a{box-shadow:inset 1px 0 0 rgba(255,255,255,.3)}
+.ah-links a:hover{background:rgba(255,255,255,.16)}
+
+/* ---- section heads & text ---- */
+.kicker{color:#7DE3F2}
+.kicker::before,.sec-head.center .kicker::after{background:linear-gradient(90deg,#7555D9,#38C6D9);height:2px}
+.sec-head h2::after{background:linear-gradient(90deg,#7555D9,#38C6D9,#FFB86B)}
+.sec-head p,.hero p.lede,.svc p,.step p,.feat p,.vmv p,.enquiry .side p,.faq p,.visit-card address,.form-note,.svc-note{color:var(--ink2)}
+.hand{color:#FFCF99}
+.ic{box-shadow:0 10px 20px -10px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -2px 3px rgba(0,0,0,.22),0 0 0 1.5px rgba(56,198,217,.35)}
+.ic svg{stroke:#FFFFFF}
+.ic-mint{background:linear-gradient(135deg,#8B6BE8,#7555D9)}
+.ic-gold{background:linear-gradient(135deg,#FFB86B,#F07F4F)}
+.ic-sky{background:linear-gradient(135deg,#38C6D9,#1F7FB8)}
+
+/* ---- about ---- */
+.vmv h3{color:var(--ink)}
+
+/* ---- academics ---- */
+.prog-grid{border-top-color:var(--line)}
+.prog{border-bottom-color:var(--line)}
+.prog:hover{background:rgba(255,255,255,.05)}
+.prog .stage{color:#8FE8F5}
+.prog p{color:var(--ink2)}
+.prog li{color:var(--ink)}
+.prog li::before{background:#38C6D9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101C2C' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/9px no-repeat;box-shadow:0 0 10px -2px rgba(56,198,217,.7)}
+.link-btn{color:var(--teal)}
+.link-btn:hover{color:var(--amber)}
+
+/* ---- therapies ---- */
+.svc{border-top:5px solid #7555D9}
+.svc:nth-child(6n+2){border-top-color:#38C6D9}
+.svc:nth-child(6n+3){border-top-color:#FFB86B}
+.svc:nth-child(6n+4){border-top-color:#9D7BFF}
+.svc:nth-child(6n+5){border-top-color:#7DE3F2}
+.svc:nth-child(6n){border-top-color:#FFCF99}
+.svc h3{color:var(--ink)}
+.svc .more{color:var(--ink2);border-top-color:rgba(255,255,255,.16)}
+.svc-grid .svc:last-child{background:linear-gradient(165deg,rgba(117,85,217,.5),rgba(23,42,58,.85) 60%,rgba(18,116,140,.4)) !important;border-color:rgba(56,198,217,.4)}
+.tcats-title{color:var(--ink)}
+.tcat:nth-child(1){--c:#38C6D9 !important}
+.tcat:nth-child(2){--c:#9D7BFF !important}
+.tcat:nth-child(3){--c:#FFB86B !important}
+.tcat:nth-child(4){--c:#FF8AC2 !important}
+.tcat:nth-child(5){--c:#7DE3F2 !important}
+.tcat:nth-child(6){--c:#C4B0FF !important}
+.tcat:nth-child(7){--c:#4ADE80 !important}
+.tcat:nth-child(8){--c:#FFCF99 !important}
+.tcat:nth-child(9){--c:#38C6D9 !important}
+.tcat:nth-child(10){--c:#9D7BFF !important}
+.tcat-ic{background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.04));box-shadow:0 14px 28px -16px rgba(0,0,0,.6),0 0 18px -8px var(--c,#38C6D9),inset 0 1px 0 rgba(255,255,255,.16);backdrop-filter:blur(8px) saturate(1.4);-webkit-backdrop-filter:blur(8px) saturate(1.4)}
+.tcat:hover .tcat-ic,.tcat:focus-visible .tcat-ic{background:rgba(255,255,255,.14)}
+.tcat-lbl{color:#E8ECF7}
+
+/* ---- benefit band ---- */
+.benefit-band{background:linear-gradient(180deg,rgba(255,255,255,.09) 0%,rgba(255,255,255,0) 42%),linear-gradient(135deg,rgba(117,85,217,.62) 0%,rgba(23,42,58,.94) 55%,rgba(18,116,140,.55) 100%);border-color:rgba(56,198,217,.4);box-shadow:0 32px 58px -20px rgba(0,0,0,.65),0 0 34px -12px rgba(117,85,217,.55),inset 0 1px 0 rgba(255,255,255,.22)}
+.benefit-band::before{border-color:rgba(255,184,107,.45)}
+.benefit{border-top-color:rgba(255,255,255,.22)}
+.benefit b{color:#FFB86B}
+
+/* ---- approach / why ---- */
+.step .num{color:#9D7BFF}
+.why-list .feat{background:none;border:none;border-top:1px solid var(--line);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0}
+.why-list .feat:first-child{border-top:none}
+.feat h3{color:var(--ink)}
+.why-photo figcaption{background:linear-gradient(180deg,rgba(23,42,58,.94),rgba(16,28,44,.86));border-color:rgba(56,198,217,.4);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);box-shadow:0 14px 28px -14px rgba(0,0,0,.6)}
+.why-quote h3{color:var(--amber)}
+.why-quote p{color:var(--ink)}
+
+/* ---- gallery & videos ---- */
+.gal-filters button{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:var(--ink);box-shadow:0 8px 18px -12px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4)}
+.gal-filters button.active{background:var(--grad);border-color:rgba(56,198,217,.5);color:#fff}
+.gal figure{border-color:rgba(255,255,255,.16);box-shadow:0 18px 34px -14px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.25)}
+.gal-video{border-color:rgba(255,255,255,.16)}
+.gal-video-bar{background:linear-gradient(180deg,rgba(23,42,58,.92),rgba(16,28,44,.85));backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4)}
+.gal-video-bar b{color:var(--ink)}
+.gal-video-bar span{color:var(--ink2)}
+.vplay svg{fill:#7555D9}
+.vcard-bar b{color:var(--ink)}
+.vcard-bar span{color:var(--ink2)}
+.vcard-bar .vdur{background:linear-gradient(135deg,#7555D9,#4E6FD9);color:#fff;box-shadow:0 6px 14px -6px rgba(117,85,217,.7)}
+
+/* ---- testimonials ---- */
+.testi::before{color:rgba(255,184,107,.45);opacity:1}
+.testi .stars{color:var(--amber)}
+.testi p{color:var(--ink2)}
+.testi b{color:var(--ink)}
+.sample-tag{background:rgba(255,184,107,.16);color:#FFCF99;border-color:rgba(255,184,107,.45)}
+
+/* ---- forms & contact ---- */
+.enquiry h2{color:var(--ink)}
+.field label{color:#E8ECF7}
+.field input,.field select,.field textarea{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2);color:var(--ink);box-shadow:inset 0 1px 3px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.07)}
+.field input::placeholder,.field textarea::placeholder{color:#8FA3BC}
+.field select option{background:#172A3A;color:#F5F5FA}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(56,198,217,.28);outline:none}
+#formNote,#contactNote{color:var(--ink2) !important}
+.contact-line{color:var(--ink)}
+.contact-line .ic{background:linear-gradient(135deg,#7555D9,#38C6D9)}
+.contact-line a{color:var(--ink)}
+.contact-line a:hover{color:var(--teal)}
+.visit-card h3{color:var(--ink)}
+.side-photo img{border-color:rgba(255,255,255,.14);outline-color:rgba(56,198,217,.35);box-shadow:0 20px 38px -18px rgba(0,0,0,.6)}
+.map-box{border-color:rgba(255,255,255,.16)}
+.map-credit{color:var(--ink2)}
+.map-credit a{color:var(--ink2)}
+
+/* ---- faq ---- */
+.faq summary{color:var(--ink)}
+.faq summary::after{color:var(--amber)}
+
+/* ---- footer ---- */
+footer{background:linear-gradient(180deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,0) 30%),linear-gradient(180deg,#172A3A 0%,#0D1826 100%);border-top:1px solid rgba(117,85,217,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.1);color:#C7D2E4}
+footer h3,footer h4{color:#FFFFFF}
+footer p{color:rgba(199,210,228,.85)}
+footer a{color:#7DE3F2}
+footer a:hover{color:#FFB86B}
+.foot-tag{color:#FFB86B}
+.foot-logo{border-color:rgba(255,255,255,.35);box-shadow:0 14px 30px -14px rgba(0,0,0,.6),0 0 22px -8px rgba(117,85,217,.6)}
+.copyright{border-top-color:rgba(255,255,255,.16);color:rgba(199,210,228,.65)}
+
+/* ---- mobile action bar ---- */
+.actionbar{background:linear-gradient(180deg,rgba(23,42,58,.9),rgba(16,28,44,.86));border-top:1px solid rgba(117,85,217,.4);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);box-shadow:0 -14px 32px -16px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.1)}
+
+/* ---- micro-interactions ---- */
+.svc,.step,.testi,.faq,.vcard{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+@media(hover:hover) and (pointer:fine){
+  .svc:hover{transform:translateY(-5px)}
+  .gal figure{transition:box-shadow .3s ease}
+}
+@media (prefers-reduced-motion: reduce){
+  .btn,.svc,.step,.testi,.faq,.vcard{transition:none}
+}
+</style>
+<style id="premium-refinement-v54">
+/* ============================================================
+   PREMIUM UI REFINEMENT — exact palette refinement on top of
+   Midnight Glassmorphism. No content, link or function changes.
+   Bg #101C2C · Section #172A3A · Deep navy #1B2540
+   Teal glow #087E91 · Purple glow #6044C8
+   Headings #F8FAFC · Secondary #C5D1E2 · Highlight #FFB86B
+   Glass rgba(255,255,255,.07) / border rgba(160,200,255,.22)
+   ============================================================ */
+:root{
+  --bg-primary:#101C2C; --bg-secondary:#172A3A; --deep-navy:#1B2540;
+  --teal-glow:#087E91; --purple-glow:#6044C8;
+  --bg:#101C2C; --bg2:#172A3A; --ink:#F8FAFC; --ink2:#C5D1E2;
+  --highlight:#FFB86B; --amber:#FFB86B; --amber-dark:#FFCF99;
+  --teal:#38C6D9; --teal-dark:#8FE8F5;
+  --glass:rgba(255,255,255,0.07); --glass-brd:rgba(160,200,255,0.22); --brd:rgba(160,200,255,0.22); --line:rgba(160,200,255,0.20);
+  --grad-brand:linear-gradient(120deg,#6044C8 0%,#5B5BD6 46%,#087E91 82%,#38C6D9 115%);
+  --grad-text:linear-gradient(92deg,#C4B5FD 0%,#9D8CFF 28%,#6044C8 52%,#38C6D9 96%);
+  --grad-call:linear-gradient(135deg,#FFD29A 0%,#FFB86B 34%,#FF8A3D 72%,#F97316 100%);
+  --grad-wa:linear-gradient(135deg,#3DDC84 0%,#22C55E 42%,#1FA855 72%,#15803D 100%);
+  --card-shadow:0 22px 44px -20px rgba(0,0,0,.62),0 8px 22px -12px rgba(96,68,200,.28),inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px rgba(255,255,255,.04);
+  --card-shadow-hover:0 30px 56px -22px rgba(0,0,0,.68),0 12px 28px -10px rgba(8,126,145,.38),0 0 24px -6px rgba(96,68,200,.48),inset 0 1px 0 rgba(255,255,255,.20),inset 0 0 0 1px rgba(56,198,217,.22);
+  --glass-fill:rgba(255,255,255,0.07);
+  --glass-edge:rgba(160,200,255,0.22);
+  --glass-shadow:var(--card-shadow);
+  --glass-shadow-hover:var(--card-shadow-hover);
+}
+html{background:#101C2C;scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  background-color:#101C2C;color:#F8FAFC;
+  background-image:
+    radial-gradient(920px 540px at 88% -120px,rgba(96,68,200,.36),rgba(96,68,200,0) 64%),
+    radial-gradient(860px 520px at 4% 2%,rgba(8,126,145,.30),rgba(8,126,145,0) 62%),
+    radial-gradient(760px 520px at 96% 44%,rgba(56,198,217,.14),rgba(56,198,217,0) 68%),
+    radial-gradient(840px 560px at 6% 72%,rgba(96,68,200,.20),rgba(96,68,200,0) 68%),
+    radial-gradient(900px 560px at 50% 116%,rgba(255,184,107,.10),rgba(255,184,107,0) 66%),
+    linear-gradient(168deg,#1B2540 0%,#101C2C 38%,#172A3A 74%,#0D1826 100%);
+}
+body::before{background:radial-gradient(700px 400px at 84% 4%,rgba(96,68,200,.22),rgba(96,68,200,0) 64%),radial-gradient(640px 400px at 8% 28%,rgba(8,126,145,.20),rgba(8,126,145,0) 64%),radial-gradient(760px 460px at 55% 108%,rgba(255,184,107,.07),rgba(255,184,107,0) 66%)}
+body::after{background:radial-gradient(440px 440px at 94% 62%,rgba(96,68,200,.14),rgba(96,68,200,0) 70%),radial-gradient(400px 400px at 2% 92%,rgba(8,126,145,.14),rgba(8,126,145,0) 70%)}
+::selection{background:#6044C8;color:#fff}
+:focus-visible{outline:3px solid #38C6D9;outline-offset:2px;border-radius:8px}
+
+/* ---- Typography: white headings, soft secondary, orange highlight, gradient keywords ---- */
+h1,h2,h3{color:#F8FAFC;letter-spacing:-.014em}
+body{font-family:"Nunito","Noto Sans Kannada",system-ui,sans-serif}
+h1,h2,h3,.brand-name,.hero-logo-name,.prog .stage,.step .num,.testi b,.faq summary,.pillar b,.float-card b,.gal-video-bar b,.visit-card h3{font-family:"Baloo 2","Noto Sans Kannada",sans-serif}
+.sec-head p,.hero p.lede,.svc p,.step p,.feat p,.vmv p,.enquiry .side p,.faq p,.visit-card address,.form-note,.svc-note,.pillar span,.float-card span,.vcard-bar span,.gal-video-bar span{color:#C5D1E2}
+.kicker{color:#FFB86B;letter-spacing:.24em}
+.kicker::before,.sec-head.center .kicker::after{background:linear-gradient(90deg,#6044C8,#38C6D9);height:2px;border-radius:2px}
+.sec-head h2::after{background:linear-gradient(90deg,#6044C8,#38C6D9,#FFB86B);border:none;height:6px;border-radius:99px;width:120px}
+.benefit-band .kicker{color:#FFB86B !important}
+.hand{color:#FFCF99}
+a{color:#7DE3F2}
+a:hover{color:#FFB86B}
+
+/* ---- Glassmorphism cards: exact fill + border, blur, soft purple/cyan edge light ---- */
+.glass,.hero-panel,.about-photo,.why-photo,.map-box,.pillars,.enquiry,.visit-card{
+  background:rgba(255,255,255,0.07);
+  border:1px solid rgba(160,200,255,0.22);
+  box-shadow:var(--card-shadow);
+  backdrop-filter:blur(18px) saturate(1.5);
+  -webkit-backdrop-filter:blur(18px) saturate(1.5);
+  border-radius:20px;
+}
+.svc,.step,.testi,.faq,.vcard{border-radius:20px}
+.glass{position:relative}
+@media(hover:hover) and (pointer:fine){
+  .glass:hover,.svc:hover,.step:hover,.testi:hover,.faq:hover,.vcard:hover{box-shadow:var(--card-shadow-hover);border-color:rgba(160,200,255,.38)}
+  .svc:hover,.step:hover,.testi:hover,.faq:hover{transform:translateY(-4px)}
+}
+.svc,.step,.testi,.faq,.vcard{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.pillars{overflow:hidden}
+.pillar + .pillar{border-left-color:rgba(160,200,255,.16)}
+
+/* ---- Buttons: Call orange · WhatsApp green · Enquire purple-to-blue · Visit Us glass/cyan ---- */
+.btn{border-radius:999px;transition:transform .22s ease,box-shadow .28s ease,filter .22s ease,background .22s ease,border-color .22s ease;will-change:transform}
+.btn:active{transform:scale(.97)}
+/* Call — orange gradient (btn-gold is the Call style in the action bar) */
+.btn-gold{background:var(--grad-call);border-color:rgba(255,154,60,.65);color:#2A1503;box-shadow:0 14px 28px -10px rgba(249,115,22,.60),0 0 18px -6px rgba(255,184,107,.45),inset 0 1px 0 rgba(255,255,255,.75),inset 0 -2px 4px rgba(120,58,4,.28)}
+.btn-gold:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 20px 34px -12px rgba(249,115,22,.68),0 0 24px -4px rgba(255,184,107,.55),inset 0 1px 0 rgba(255,255,255,.85)}
+/* Nav "Enquire Now" is an Enquire action — purple-to-blue, not orange */
+.nav a.btn-gold,.mobile-nav a[href="#admissions"]:last-of-type{background:var(--grad-brand) !important;border-color:rgba(56,198,217,.50);color:#fff !important;box-shadow:0 14px 28px -10px rgba(96,68,200,.70),0 0 18px -6px rgba(8,126,145,.45),inset 0 1px 0 rgba(255,255,255,.40)}
+.nav a.btn-gold:hover{filter:brightness(1.08);transform:translateY(-2px)}
+/* WhatsApp — green gradient */
+.btn-wa{background:var(--grad-wa);border-color:rgba(21,128,61,.65);color:#fff;box-shadow:0 14px 28px -10px rgba(34,197,94,.55),0 0 18px -6px rgba(34,197,94,.35),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(6,60,28,.30)}
+.btn-wa:hover{transform:translateY(-2px);filter:brightness(1.06)}
+/* Enquire — purple-to-blue gradient (btn-teal carries Enquire / primary actions) */
+.btn-teal,.btn-therapy{background:var(--grad-brand);border-color:rgba(56,198,217,.50);color:#fff;box-shadow:0 16px 30px -10px rgba(96,68,200,.68),0 0 20px -6px rgba(8,126,145,.45),inset 0 1px 0 rgba(255,255,255,.40),inset 0 -2px 4px rgba(10,20,60,.30)}
+.btn-teal:hover,.btn-therapy:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.btn-school{background:linear-gradient(120deg,#087E91 0%,#2A9DB8 48%,#6044C8 125%);border-color:rgba(96,68,200,.55);color:#fff;box-shadow:0 16px 30px -10px rgba(8,126,145,.60),inset 0 1px 0 rgba(255,255,255,.40),inset 0 -2px 4px rgba(10,30,60,.30)}
+.btn-school:hover{transform:translateY(-2px);filter:brightness(1.07)}
+/* Visit Us — transparent dark glass, cyan border */
+.btn-ghost{background:rgba(16,28,44,.48);color:#F8FAFC;border:1.5px solid rgba(56,198,217,.62);box-shadow:0 10px 22px -12px rgba(0,0,0,.60),inset 0 1px 0 rgba(255,255,255,.14);backdrop-filter:blur(14px) saturate(1.45);-webkit-backdrop-filter:blur(14px) saturate(1.45)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:rgba(56,198,217,.95);color:#8FE8F5;box-shadow:0 16px 28px -12px rgba(0,0,0,.62),0 0 20px -6px rgba(56,198,217,.45),inset 0 1px 0 rgba(255,255,255,.18)}
+
+/* ---- Top bar, chips & small glass controls ---- */
+.topbar{background:linear-gradient(180deg,rgba(23,42,58,.90),rgba(16,28,44,.82));border-bottom:1px solid rgba(160,200,255,.20);backdrop-filter:blur(22px) saturate(1.55);-webkit-backdrop-filter:blur(22px) saturate(1.55)}
+.brand-sub{color:#9FB3CC}
+.adm-badge,.chip,.lang-switch,.gal-filters button,.menu-btn{background:rgba(255,255,255,0.07);border:1px solid rgba(160,200,255,0.22);backdrop-filter:blur(14px) saturate(1.45);-webkit-backdrop-filter:blur(14px) saturate(1.45)}
+.lang-btn.active{background:var(--grad-brand)}
+.gal-filters button.active{background:var(--grad-brand);border-color:rgba(56,198,217,.50);color:#fff}
+.actionbar{background:linear-gradient(180deg,rgba(23,42,58,.92),rgba(16,28,44,.88));border-top:1px solid rgba(160,200,255,.22);backdrop-filter:blur(20px) saturate(1.55);-webkit-backdrop-filter:blur(20px) saturate(1.55)}
+
+/* ---- Hero: prominent logo, gradient headline, attractive admissions badge ---- */
+.hero{background:radial-gradient(720px 420px at 88% 0%,rgba(96,68,200,.22),rgba(96,68,200,0) 64%),radial-gradient(680px 420px at 6% 18%,rgba(8,126,145,.20),rgba(8,126,145,0) 64%),linear-gradient(180deg,rgba(23,42,58,.62) 0%,rgba(23,42,58,.20) 58%,rgba(16,28,44,0) 100%);border-bottom:1px solid rgba(160,200,255,.18)}
+.hero-logo img{border:5px solid rgba(255,255,255,.20);outline:1px solid rgba(56,198,217,.50);outline-offset:6px;box-shadow:0 30px 58px -20px rgba(0,0,0,.68),0 0 0 10px rgba(96,68,200,.10),0 0 58px -8px rgba(96,68,200,.60),0 0 34px -10px rgba(8,126,145,.55)}
+.hero-logo-name{color:#F8FAFC}
+.hero-logo-tag{color:#FFB86B}
+.hero h1{color:#F8FAFC}
+.hero h1 em{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;font-style:italic}
+.hero .sub{color:#FFB86B}
+.adm-badge{border-radius:999px;padding:9px 18px;color:#FFE1B3;border-color:rgba(255,184,107,.58);background:linear-gradient(120deg,rgba(255,184,107,.16),rgba(96,68,200,.16) 55%,rgba(8,126,145,.16));box-shadow:0 12px 26px -10px rgba(0,0,0,.60),0 0 20px -6px rgba(255,184,107,.45),inset 0 1px 0 rgba(255,255,255,.18);letter-spacing:.14em}
+.adm-badge .dot{background:#FFB86B;box-shadow:0 0 12px 3px rgba(255,184,107,.70)}
+.chip{color:#8FE8F5;border-color:rgba(160,200,255,.24)}
+.hero-note b{color:#F8FAFC}
+.hero-slider{box-shadow:0 30px 60px -28px rgba(0,0,0,.72),0 18px 44px -18px rgba(96,68,200,.50);border-bottom:1px solid rgba(160,200,255,.16)}
+.action-hero{background:linear-gradient(90deg,#1B2540 0%,#6044C8 46%,#087E91 100%);box-shadow:0 22px 40px -20px rgba(96,68,200,.65),inset 0 1px 0 rgba(255,255,255,.30)}
+
+/* ---- Mission / Vision / Values: vibrant circular icons, cyan + orange highlights ---- */
+.vmv{gap:16px;margin-top:28px}
+.vmv .item{padding:20px 22px;gap:16px;align-items:flex-start;border-radius:18px}
+.vmv h3{color:#F8FAFC;font-size:1.14rem;margin-bottom:4px}
+.vmv p{color:#C5D1E2;line-height:1.62}
+.vmv .ic{width:56px;height:56px;flex:0 0 56px;border:1px solid rgba(255,255,255,.28)}
+.vmv .item:nth-child(1) .ic{background:linear-gradient(135deg,#38C6D9 0%,#087E91 100%);box-shadow:0 12px 24px -10px rgba(8,126,145,.75),0 0 18px -4px rgba(56,198,217,.55),inset 0 1px 0 rgba(255,255,255,.55)}
+.vmv .item:nth-child(2) .ic{background:linear-gradient(135deg,#FFCF99 0%,#FFB86B 38%,#FF7A3D 100%);box-shadow:0 12px 24px -10px rgba(249,115,22,.70),0 0 18px -4px rgba(255,184,107,.55),inset 0 1px 0 rgba(255,255,255,.60)}
+.vmv .item:nth-child(3) .ic{background:linear-gradient(135deg,#9D8CFF 0%,#6044C8 100%);box-shadow:0 12px 24px -10px rgba(96,68,200,.78),0 0 18px -4px rgba(96,68,200,.60),inset 0 1px 0 rgba(255,255,255,.50)}
+.ic-mint{background:linear-gradient(135deg,#38C6D9,#087E91)}
+.ic-gold{background:linear-gradient(135deg,#FFB86B,#FF7A3D)}
+.ic-sky{background:linear-gradient(135deg,#9D8CFF,#6044C8)}
+.ic{box-shadow:0 10px 20px -10px rgba(0,0,0,.62),inset 0 1px 0 rgba(255,255,255,.50),inset 0 -2px 3px rgba(0,0,0,.22),0 0 0 1.5px rgba(160,200,255,.28)}
+.pillar:nth-child(1) svg{stroke:#38C6D9}.pillar:nth-child(2) svg{stroke:#FFB86B}.pillar:nth-child(3) svg{stroke:#9D8CFF}
+
+/* ---- Sections, therapies, steps & forms on the refined palette ---- */
+section[id]{scroll-margin-top:92px}
+.prog .stage{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.prog li::before{background:#38C6D9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101C2C' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/9px no-repeat;box-shadow:0 0 10px -2px rgba(56,198,217,.70)}
+.svc{border-top:5px solid #6044C8}
+.svc:nth-child(6n+2){border-top-color:#38C6D9}.svc:nth-child(6n+3){border-top-color:#FFB86B}.svc:nth-child(6n+4){border-top-color:#9D8CFF}.svc:nth-child(6n+5){border-top-color:#087E91}.svc:nth-child(6n){border-top-color:#FFCF99}
+.step .num{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.benefit-band{background:linear-gradient(180deg,rgba(255,255,255,.08) 0%,rgba(255,255,255,0) 42%),linear-gradient(135deg,rgba(96,68,200,.62) 0%,rgba(23,42,58,.94) 55%,rgba(8,126,145,.55) 100%);border:1px solid rgba(160,200,255,.24);box-shadow:0 32px 58px -20px rgba(0,0,0,.66),0 0 34px -12px rgba(96,68,200,.55),inset 0 1px 0 rgba(255,255,255,.20)}
+.benefit b{color:#FFB86B}
+.field label{color:#EAF0F8}
+.field input,.field select,.field textarea{background:rgba(255,255,255,0.06);border:1px solid rgba(160,200,255,0.22);color:#F8FAFC}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#38C6D9;box-shadow:0 0 0 3px rgba(56,198,217,.28)}
+.field select option{background:#172A3A;color:#F8FAFC}
+.contact-line .ic{background:linear-gradient(135deg,#6044C8,#087E91)}
+.why-photo figcaption{background:linear-gradient(180deg,rgba(23,42,58,.95),rgba(16,28,44,.88));border:1px solid rgba(160,200,255,.24);color:#F8FAFC}
+footer{background:linear-gradient(180deg,rgba(255,255,255,.04) 0%,rgba(255,255,255,0) 30%),linear-gradient(180deg,#172A3A 0%,#101C2C 58%,#0D1826 100%);border-top:1px solid rgba(160,200,255,.20)}
+footer a{color:#7DE3F2}footer a:hover{color:#FFB86B}.foot-tag{color:#FFB86B}
+
+/* ---- Smooth micro-interactions & responsive polish ---- */
+.reveal{transition:opacity .8s cubic-bezier(.2,.7,.25,1),transform .8s cubic-bezier(.2,.7,.25,1)}
+.tcat-ic{transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+.tcat:hover .tcat-ic{box-shadow:0 16px 30px -14px rgba(0,0,0,.62),0 0 20px -6px var(--c,#38C6D9),inset 0 1px 0 rgba(255,255,255,.20)}
+@media(max-width:700px){
+  .vmv .item{padding:18px 18px}
+  .hero-ctas .btn{flex:1 1 auto}
+  .actionbar .btn{letter-spacing:0}
+  section{padding:64px 0}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .btn,.glass,.svc,.step,.testi,.faq,.vcard,.tcat-ic{transition:none !important}
+  .btn:hover,.glass:hover,.svc:hover,.step:hover,.testi:hover,.faq:hover{transform:none !important}
+}
+</style>
+<style id="premium-polish-final">
+/* ============================================================
+   FULL PREMIUM POLISH — final refinement pass over Midnight
+   Glassmorphism + v54. Colour balance, spacing rhythm, glass
+   depth, typography, micro-interactions and mobile finish.
+   Palette unchanged: #101C2C / #172A3A · purple #7555D9 →
+   cyan #38C6D9 · highlight #FFB86B · headings #F8FAFC ·
+   secondary #C5D1E2. Restyle only — no content changes.
+   ============================================================ */
+:root{
+  --ease:cubic-bezier(.22,.68,.26,1);
+  --shadow-1:0 2px 6px -2px rgba(0,0,0,.45);
+  --shadow-2:0 14px 30px -14px rgba(0,0,0,.55),0 6px 16px -8px rgba(96,68,200,.22);
+  --shadow-3:0 30px 56px -24px rgba(0,0,0,.66),0 14px 30px -12px rgba(8,126,145,.30),0 0 26px -8px rgba(96,68,200,.42);
+  --card-shadow:var(--shadow-1),var(--shadow-2),inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.05);
+  --card-shadow-hover:var(--shadow-1),var(--shadow-3),inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 0 1px rgba(56,198,217,.20);
+  --glass-shadow:var(--card-shadow);
+  --glass-shadow-hover:var(--card-shadow-hover);
+}
+
+/* ---- Colour balance: deeper, richer base with controlled glow ---- */
+body{
+  background-image:
+    radial-gradient(960px 560px at 88% -140px,rgba(96,68,200,.34),rgba(96,68,200,0) 62%),
+    radial-gradient(880px 540px at 3% 0%,rgba(8,126,145,.28),rgba(8,126,145,0) 60%),
+    radial-gradient(780px 540px at 97% 42%,rgba(56,198,217,.13),rgba(56,198,217,0) 66%),
+    radial-gradient(860px 580px at 5% 70%,rgba(96,68,200,.18),rgba(96,68,200,0) 66%),
+    radial-gradient(940px 580px at 50% 118%,rgba(255,184,107,.09),rgba(255,184,107,0) 64%),
+    linear-gradient(168deg,#1B2540 0%,#101C2C 36%,#14263A 68%,#0C1725 100%);
+}
+::selection{background:#6044C8;color:#fff}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#0C1725}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#6044C8,#087E91);border-radius:99px;border:2px solid #0C1725}
+
+/* ---- Typography: finer tracking, calmer rhythm, cleaner measure ---- */
+body{line-height:1.66;letter-spacing:.002em}
+h1,h2,h3{letter-spacing:-.018em;line-height:1.16;text-wrap:balance}
+.sec-head{margin-bottom:48px}
+.sec-head h2{font-size:clamp(1.85rem,3.9vw,2.65rem);line-height:1.14}
+.sec-head p{font-size:1.09rem;line-height:1.7;max-width:44rem}
+.sec-head.center p{margin-left:auto;margin-right:auto}
+.sec-head h2::after{width:132px;height:6px;margin-top:20px;box-shadow:0 2px 12px -2px rgba(96,68,200,.55)}
+.kicker{font-size:.76rem;font-weight:800;letter-spacing:.26em}
+.kicker::before,.sec-head.center .kicker::after{width:38px}
+.svc h3,.step h3,.feat h3,.vmv h3{letter-spacing:-.008em;line-height:1.28}
+.svc p,.step p,.feat p,.vmv p,.faq p{line-height:1.66}
+.hero h1{line-height:1.13;letter-spacing:-.02em}
+.hero p.lede{line-height:1.72;font-size:1.14rem}
+.hero .sub{letter-spacing:.005em}
+
+/* ---- Spacing rhythm: one vertical beat across every section ---- */
+section{padding:96px 0}
+.wrap{padding:0 24px}
+.svc-grid,.steps,.testi-grid,.vfeed{gap:22px}
+.vmv{gap:16px}
+.about-grid{gap:44px}
+.why-layout{gap:44px}
+.enquiry{gap:42px;padding:44px}
+.faq-list{gap:14px}
+
+/* ---- Glass cards: layered depth, lit top edge, elegant radius ---- */
+.glass,.hero-panel,.about-photo,.why-photo,.map-box,.pillars,.enquiry,.visit-card{
+  background:linear-gradient(168deg,rgba(255,255,255,.105) 0%,rgba(255,255,255,.07) 34%,rgba(255,255,255,.045) 100%);
+  border:1px solid rgba(160,200,255,.24);
+  border-radius:22px;
+}
+.svc,.step,.testi,.faq,.vcard,.hero-note{border-radius:22px}
+.svc-photo{border-radius:21px 21px 0 0}
+.gal figure{border-radius:14px}
+.glass,.svc,.step,.testi,.faq,.vcard,.pillar,.chip,.tcat-ic,.gal figure{
+  transition:transform .38s var(--ease),box-shadow .38s var(--ease),border-color .38s var(--ease),background-color .38s var(--ease);
+}
+@media(hover:hover) and (pointer:fine){
+  .glass:hover,.svc:hover,.step:hover,.testi:hover,.faq:hover,.vcard:hover{
+    transform:translateY(-5px);
+    border-color:rgba(160,200,255,.42);
+  }
+  .svc:hover .ic,.step:hover .ic,.feat:hover .ic{transform:scale(1.07) rotate(-2deg)}
+  .chip:hover{transform:translateY(-2px);border-color:rgba(56,198,217,.55);color:#B9F1FA}
+  .gal figure:hover{border-color:rgba(160,200,255,.45);box-shadow:0 24px 44px -16px rgba(0,0,0,.66),0 0 22px -8px rgba(96,68,200,.5),inset 0 1px 0 rgba(255,255,255,.3)}
+}
+.ic{transition:transform .38s var(--ease)}
+.svc:active,.step:active,.testi:active,.faq:active,.vcard:active{transform:translateY(-1px) scale(.995)}
+
+/* photo frames: a touch more presence, gentle zoom on hover */
+.about-photo,.why-photo{padding:12px}
+.about-photo img,.why-photo img{border-radius:14px}
+.side-photo img{border-radius:14px}
+@media(hover:hover) and (pointer:fine){
+  .about-photo img,.why-photo img{transition:transform .6s var(--ease)}
+  .about-photo:hover img,.why-photo:hover img{transform:scale(1.015)}
+}
+
+/* ---- Buttons: richer gradients, softer glow, confident press ---- */
+.btn{min-height:52px;padding:14px 26px;font-size:1rem;letter-spacing:.02em;position:relative}
+.btn-sm{min-height:46px;padding:10px 20px}
+.btn-gold{box-shadow:0 16px 30px -12px rgba(249,115,22,.62),0 0 20px -6px rgba(255,184,107,.42),inset 0 1px 0 rgba(255,255,255,.8),inset 0 -2px 5px rgba(120,58,4,.30)}
+.btn-gold:hover{box-shadow:0 22px 38px -14px rgba(249,115,22,.7),0 0 28px -4px rgba(255,184,107,.55),inset 0 1px 0 rgba(255,255,255,.9)}
+.btn-wa{box-shadow:0 16px 30px -12px rgba(34,197,94,.55),0 0 20px -6px rgba(34,197,94,.32),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -2px 5px rgba(6,60,28,.32)}
+.btn-teal,.btn-therapy{box-shadow:0 18px 32px -12px rgba(96,68,200,.68),0 0 22px -6px rgba(8,126,145,.42),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 5px rgba(10,20,60,.32)}
+.btn-teal:hover,.btn-therapy:hover{box-shadow:0 24px 40px -14px rgba(96,68,200,.75),0 0 30px -4px rgba(56,198,217,.5),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-school{box-shadow:0 18px 32px -12px rgba(8,126,145,.6),0 0 22px -6px rgba(96,68,200,.35),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 5px rgba(10,30,60,.32)}
+.btn:focus-visible,.lang-btn:focus-visible,.gal-filters button:focus-visible,.hs-arrow:focus-visible,.hs-dot:focus-visible{outline:3px solid #38C6D9;outline-offset:3px}
+
+/* ---- Nav: calmer bar, gradient underline glide on links ---- */
+.topbar{box-shadow:0 20px 38px -18px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.13)}
+.topbar-in{padding:13px 0}
+.nav a:not(.btn){position:relative;border-radius:999px}
+.nav a:not(.btn)::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:2px;border-radius:2px;background:linear-gradient(90deg,#7555D9,#38C6D9);transform:scaleX(0);transform-origin:left center;transition:transform .32s var(--ease);opacity:.9}
+.nav a:not(.btn):hover::after{transform:scaleX(1)}
+.brand-logo{box-shadow:0 10px 22px -10px rgba(0,0,0,.65),0 0 18px -4px rgba(96,68,200,.55)}
+.mobile-nav a{min-height:50px}
+
+/* ---- Hero finish: glow ring breathes softly, badge & slider crisper ---- */
+.hero{padding:68px 0 88px}
+.hero-logo{margin-bottom:44px}
+.hero-logo img{box-shadow:0 32px 60px -22px rgba(0,0,0,.7),0 0 0 10px rgba(96,68,200,.10),0 0 64px -8px rgba(96,68,200,.6),0 0 38px -10px rgba(8,126,145,.55)}
+.adm-badge{transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+@media(hover:hover) and (pointer:fine){.adm-badge:hover{transform:translateY(-1px);box-shadow:0 16px 30px -12px rgba(0,0,0,.62),0 0 26px -4px rgba(255,184,107,.55),inset 0 1px 0 rgba(255,255,255,.2)}}
+.hero-slider{border-radius:0;box-shadow:0 34px 64px -30px rgba(0,0,0,.75),0 20px 46px -18px rgba(96,68,200,.5)}
+.hs-arrow{transition:background .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}
+.hs-arrow:hover{box-shadow:0 14px 28px -10px rgba(0,0,0,.6),0 0 16px -4px rgba(56,198,217,.5)}
+.action-hero{box-shadow:0 24px 44px -22px rgba(96,68,200,.7),inset 0 1px 0 rgba(255,255,255,.32)}
+.ah-links a{transition:background .25s var(--ease)}
+.ah-links a:active{background:rgba(255,255,255,.22)}
+
+/* ---- Section details: dividers, quotes, faq, footer ---- */
+.prog{padding:36px 12px;border-radius:14px}
+.prog:hover{background:rgba(255,255,255,.055)}
+.why-quote{padding:36px 40px}
+.why-quote p{line-height:1.55}
+.testi::before{color:rgba(255,184,107,.5)}
+.faq summary{transition:color .25s var(--ease)}
+.faq summary:hover{color:#B9F1FA}
+.faq summary{min-height:52px}
+footer{padding-top:60px}
+footer a{transition:color .2s var(--ease)}
+.copyright{padding-top:22px}
+.link-btn{transition:color .22s var(--ease),transform .22s var(--ease)}
+.link-btn:active{transform:scale(.97)}
+.contact-line a{transition:color .2s var(--ease)}
+.field input,.field select,.field textarea{transition:border-color .25s var(--ease),box-shadow .25s var(--ease);font-size:16px}
+.gal-filters button{min-height:48px;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s var(--ease),border-color .25s var(--ease)}
+@media(hover:hover) and (pointer:fine){.gal-filters button:hover{transform:translateY(-2px);border-color:rgba(160,200,255,.45)}}
+.vplay-ic{transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.vplay:hover .vplay-ic{box-shadow:0 18px 34px -10px rgba(0,0,0,.55),0 0 22px -4px rgba(117,85,217,.55)}
+
+/* ---- Mobile: perfect tap targets, no crowding, calm rhythm ---- */
+@media(max-width:1020px){
+  section{padding:80px 0}
+}
+@media(max-width:700px){
+  section{padding:58px 0}
+  .wrap{padding:0 18px}
+  .sec-head{margin-bottom:36px}
+  .sec-head h2{font-size:clamp(1.62rem,6.4vw,1.95rem)}
+  .sec-head p{font-size:1.02rem;line-height:1.66}
+  .hero{padding:48px 0 64px}
+  .hero-logo{margin-bottom:34px}
+  .hero h1{font-size:clamp(1.78rem,8.2vw,2.1rem)}
+  .hero p.lede{font-size:1.05rem}
+  .hero-ctas{gap:10px}
+  .hero-ctas .btn{flex:1 1 44%;min-height:56px}
+  .enquiry{padding:26px 20px;gap:30px}
+  .svc,.step,.testi{padding:24px 22px}
+  .svc-photo{margin:-24px -22px 18px;width:calc(100% + 44px);border-radius:20px 20px 0 0}
+  .vmv .item{padding:18px}
+  .why-quote{padding:28px 22px}
+  .benefit-band{padding:32px 22px}
+  .visit-card{padding:26px 22px}
+  .actionbar{gap:8px;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
+  .actionbar .btn{min-height:52px;font-size:.94rem;padding:10px 4px}
+  .ah-links a{min-height:56px}
+  .gal{gap:10px}
+  .vfeed{gap:14px}
+  footer{padding-bottom:140px}
+}
+@media(max-width:380px){
+  .hero-ctas .btn{flex:1 1 100%}
+  .actionbar .btn{font-size:.88rem}
+}
+
+/* ---- Reduced motion: everything settles ---- */
+@media (prefers-reduced-motion: reduce){
+  .glass,.svc,.step,.testi,.faq,.vcard,.pillar,.chip,.tcat-ic,.gal figure,.ic,.btn,.hs-arrow,.adm-badge,.gal-filters button,.link-btn{transition:none !important}
+  .glass:hover,.svc:hover,.step:hover,.testi:hover,.faq:hover,.vcard:hover,.chip:hover,.gal-filters button:hover{transform:none !important}
+  .svc:hover .ic,.step:hover .ic,.feat:hover .ic{transform:none !important}
+  .about-photo:hover img,.why-photo:hover img{transform:none !important}
+  .nav a:not(.btn)::after{transition:none}
+}
+</style>
+<style id="gallery-motion-v56">
+/* ============================================================
+   GALLERY MOTION — photos rise in one by one on scroll, a
+   gentle hover zoom, and a buttery lightbox with prev / next
+   slide transitions. Transform + opacity only, so it stays
+   smooth with no lag or jumpiness. Palette unchanged.
+   ============================================================ */
+
+/* ---- staggered one-by-one reveal (class added by JS on scroll) ---- */
+@keyframes galIn{
+  from{opacity:0;transform:translateY(30px) scale(.975)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+.gal figure.gin{animation:galIn .8s cubic-bezier(.22,.68,.26,1) both;animation-delay:var(--gd,0ms)}
+
+/* ---- gentle hover zoom + caption settle ---- */
+.gal img{transition:transform .85s cubic-bezier(.22,.68,.26,1)}
+.gal figure:hover img{transform:scale(1.08)}
+.gal figcaption{transition:background .5s ease}
+.gal figure:hover figcaption{background:linear-gradient(transparent,rgba(5,14,26,.94))}
+.gal figure:focus-visible{outline:3px solid #38C6D9;outline-offset:3px}
+
+/* ---- lightbox: soft fade + scale in, glass backdrop ----
+   The closed lightbox keeps display:none (base rule), so its
+   controls only exist while it is open; open/close motion is
+   keyframe-driven so it still fades buttery-smooth. */
+.lb{background:rgba(6,13,24,.94);backdrop-filter:blur(12px) saturate(1.3);-webkit-backdrop-filter:blur(12px) saturate(1.3)}
+.lb.open{animation:lbFadeIn .42s cubic-bezier(.22,.68,.26,1)}
+.lb.closing{display:flex;animation:lbFadeOut .36s cubic-bezier(.22,.68,.26,1) forwards}
+@keyframes lbFadeIn{from{opacity:0}to{opacity:1}}
+@keyframes lbFadeOut{from{opacity:1}to{opacity:0}}
+.lb img{max-height:80vh;box-shadow:0 34px 70px -22px rgba(0,0,0,.8),0 0 34px -10px rgba(96,68,200,.45)}
+.lb.open img{animation:lbImgIn .55s cubic-bezier(.22,.68,.26,1)}
+@keyframes lbImgIn{from{opacity:0;transform:scale(.96) translateY(16px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.lb img.lb-in-next{animation:lbNext .5s cubic-bezier(.22,.68,.26,1)}
+.lb img.lb-in-prev{animation:lbPrev .5s cubic-bezier(.22,.68,.26,1)}
+@keyframes lbNext{from{opacity:0;transform:translateX(52px) scale(.985)}to{opacity:1;transform:translateX(0) scale(1)}}
+@keyframes lbPrev{from{opacity:0;transform:translateX(-52px) scale(.985)}to{opacity:1;transform:translateX(0) scale(1)}}
+.lb.open .cap{animation:lbCapIn .5s ease .1s both}
+@keyframes lbCapIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* ---- lightbox controls ---- */
+.lb-count{position:absolute;top:22px;left:22px;z-index:2;color:#E8ECF7;font-weight:800;font-size:.88rem;letter-spacing:.06em;background:rgba(255,255,255,.1);border:1px solid rgba(160,200,255,.28);border-radius:999px;padding:7px 15px}
+.lb.open .lb-count{animation:lbCapIn .5s ease .15s both}
+#lbClose{z-index:2;transition:background .3s ease,transform .45s cubic-bezier(.22,.68,.26,1),box-shadow .3s ease}
+#lbClose:hover{background:rgba(190,60,60,.5);transform:rotate(90deg);box-shadow:0 0 18px -4px rgba(255,120,120,.6)}
+.lb .lb-nav{top:50%;transform:translateY(-50%);z-index:2;width:56px;height:56px;font-size:1.85rem;line-height:1;display:grid;place-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(160,200,255,.32);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .3s ease,box-shadow .3s ease,transform .25s ease}
+.lb .lb-prev{left:20px;right:auto}
+.lb .lb-next{right:20px}
+.lb .lb-nav:hover{background:rgba(96,68,200,.5);box-shadow:0 0 22px -4px rgba(56,198,217,.65)}
+.lb .lb-nav:active{transform:translateY(-50%) scale(.93)}
+@media(max-width:640px){
+  .lb{padding:16px 12px}
+  .lb .lb-nav{width:48px;height:48px;font-size:1.55rem}
+  .lb .lb-prev{left:10px}
+  .lb .lb-next{right:10px}
+  .lb-count{top:20px;left:14px}
+}
+
+/* ---- reduced motion: everything settles instantly ---- */
+@media (prefers-reduced-motion: reduce){
+  .gal figure.gin{animation:none}
+  .gal img{transition:none}
+  .gal figure:hover img{transform:none}
+  #lbClose,.lb .lb-nav{transition:none !important}
+  .lb.open,.lb.closing,.lb.open img,.lb.open .cap,.lb.open .lb-count,.lb img.lb-in-next,.lb img.lb-in-prev{animation:none !important}
+  #lbClose:hover{transform:none}
+  .lb .lb-nav:active{transform:translateY(-50%)}
+}
+</style>
+<style id="faculty-section">
+/* ============================================================
+   FACULTY — elegant glass portrait cards in the midnight
+   glassmorphism system: prominent photo, gradient role pill,
+   education / experience rows, gold marking for the Head of
+   the Institute. Transform + opacity motion only.
+   ============================================================ */
+.fgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:920px;margin-inline:auto}
+.fcard{overflow:hidden;border-radius:22px;padding:0;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.fphoto{position:relative;aspect-ratio:1/1;overflow:hidden;background:#0D1826}
+.fphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 14%;display:block;transition:transform .8s cubic-bezier(.22,.68,.26,1)}
+.fphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,28,44,0) 52%,rgba(16,28,44,.5) 100%);pointer-events:none}
+.fbody{padding:22px 24px 26px;display:flex;flex-direction:column;gap:13px;flex:1}
+.frole{align-self:flex-start;font-family:"Nunito",sans-serif;font-weight:800;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;color:#fff;background:linear-gradient(120deg,#7555D9,#4E6FD9 55%,#38C6D9);padding:7px 14px;border-radius:999px;box-shadow:0 10px 20px -10px rgba(117,85,217,.7),inset 0 1px 0 rgba(255,255,255,.35)}
+.fcard h3{font-size:1.45rem;margin:0}
+.fmeta{display:flex;flex-direction:column;gap:9px;margin-top:auto}
+.frow{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-top:1px solid rgba(160,200,255,.16);padding-top:10px}
+.flabel{color:#7DE3F2;font-weight:800;font-family:"Nunito",sans-serif;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.fval{color:var(--ink);font-weight:700;font-size:1rem;text-align:right}
+.fhead-badge{position:absolute;top:14px;left:14px;z-index:2;background:linear-gradient(120deg,#FFB86B,#F07F4F);color:#2A1503;font-family:"Nunito",sans-serif;font-weight:900;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 12px 24px -10px rgba(240,127,79,.75),inset 0 1px 0 rgba(255,255,255,.6)}
+.fcard-head{border-color:rgba(255,184,107,.55);box-shadow:0 24px 48px -20px rgba(0,0,0,.62),0 10px 26px -10px rgba(255,184,107,.38),inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px rgba(255,184,107,.22)}
+@media(hover:hover) and (pointer:fine){
+  .fcard:hover{transform:translateY(-6px)}
+  .fcard:hover .fphoto img{transform:scale(1.05)}
+}
+@media(max-width:640px){
+  .fgrid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .fcard{border-radius:16px}
+  .fbody{padding:14px 14px 16px;gap:9px}
+  .fcard h3{font-size:1.02rem;line-height:1.25}
+  .frole{font-size:.58rem;letter-spacing:.05em;padding:5px 9px}
+  .fmeta{gap:7px}
+  .frow{flex-direction:column;align-items:flex-start;gap:1px;padding-top:7px}
+  .flabel{font-size:.64rem;letter-spacing:.1em}
+  .fval{font-size:.88rem;text-align:left}
+  .fhead-badge{top:8px;left:8px;font-size:.58rem;letter-spacing:.04em;padding:6px 9px}
+}
+@media (prefers-reduced-motion: reduce){
+  .fcard,.fphoto img{transition:none}
+  .fcard:hover .fphoto img{transform:none}
+}
+</style>
+<style id="therapies-home">
+/* ============================================================
+   THERAPIES ON THE HOME PAGE — the Therapies section is a
+   normal home-page section again; the nav "Therapies" button
+   is a plain link that scrolls to it. The rules below keep
+   that button visible (never clipped) in both menus.
+   ============================================================ */
+/* --- Therapies nav button: a real button, never clipped ---
+   Root cause of the "missing" button: the desktop nav carried 9 text
+   links + Enquire + the EN/KN switcher inside the 1180px wrap, so the
+   row overflowed the viewport and the page's overflow-x:hidden clipped
+   its right end (the audit caught the language buttons 78–141px past
+   the edge), while "Therapies" itself was only plain text among nine
+   links — and plain text again inside the mobile menu. Fix: widen the
+   header row, tighten link padding so the whole row fits, and style
+   Therapies as a gradient pill button in both menus. */
+.topbar .wrap{max-width:1440px;padding:0 14px}
+.nav a,.nav .lang-switch{flex-shrink:0}
+.nav a.nav-therapy,.mobile-nav a.nav-therapy{background:linear-gradient(135deg,#7555D9 0%,#38C6D9 100%);color:#fff!important;border:1px solid rgba(56,198,217,.6);border-radius:999px;font-weight:900;box-shadow:0 12px 26px -10px rgba(117,85,217,.75),0 0 18px -6px rgba(56,198,217,.5),inset 0 1px 0 rgba(255,255,255,.35)}
+.nav a.nav-therapy::after{display:none}
+.nav a.nav-therapy:hover{background:linear-gradient(135deg,#8266E3 0%,#4AD0E6 100%);color:#fff;transform:translateY(-1px);box-shadow:0 16px 30px -10px rgba(117,85,217,.85),0 0 24px -4px rgba(56,198,217,.6),inset 0 1px 0 rgba(255,255,255,.4)}
+.nav a.nav-therapy:focus-visible,.mobile-nav a.nav-therapy:focus-visible{outline:2px solid #38C6D9;outline-offset:2px}
+.mobile-nav a.nav-therapy{justify-content:center;font-size:1.02rem;min-height:52px}
+.mobile-nav a.nav-therapy:hover{background:linear-gradient(135deg,#8266E3 0%,#4AD0E6 100%)}
+@media(min-width:1021px){
+  .nav{gap:0}
+  .nav a:not(.btn){padding:9px 8px;font-size:.87rem}
+  .nav a.btn-gold{padding:9px 14px;margin-left:3px}
+  .lang-switch{margin-left:6px;padding:3px}
+  .lang-btn{padding:7px 8px;font-size:.8rem}
+  .brand{gap:9px}
+  .brand-sub{white-space:nowrap;font-size:.64rem}
+}
+</style>
+<style id="therapy-circles-dark">
+/* ============================================================
+   HOME PAGE — "Explore Our Therapies" as colourful circular
+   icon badges, adapted to the midnight glass theme: vibrant
+   dashed borders and glowing icons on dark glass, therapy name
+   underneath, 3 per row on phone. Each circle is a plain link
+   that scrolls to that therapy's detail card below.
+   Scoped to #therapies so the rest of the site is untouched.
+   ============================================================ */
+#therapies .tcats{padding:14px 0 10px}
+#therapies .tcats-title{color:#F8FAFC;font-size:clamp(1.65rem,3.6vw,2.25rem);margin:0 0 8px}
+#therapies .tcats-title::after{content:"";display:block;width:132px;height:6px;border-radius:99px;margin:16px auto 30px;background:linear-gradient(90deg,#6044C8,#38C6D9,#FFB86B);box-shadow:0 2px 12px -2px rgba(96,68,200,.55)}
+#therapies .tcats-grid{grid-template-columns:repeat(5,1fr);gap:32px 14px;max-width:920px;margin:0 auto;justify-items:center}
+#therapies .tcat{max-width:172px;width:100%;border-radius:20px;padding:6px 2px 2px}
+#therapies .tcat:focus-visible{outline:3px solid var(--c,#38C6D9);outline-offset:3px}
+/* vibrant per-therapy colours (win over the muted midnight set) */
+#therapies .tcat:nth-child(1){--c:#12B981 !important}
+#therapies .tcat:nth-child(2){--c:#35A6F5 !important}
+#therapies .tcat:nth-child(3){--c:#FF7A1A !important}
+#therapies .tcat:nth-child(4){--c:#F553A5 !important}
+#therapies .tcat:nth-child(5){--c:#9D5CFF !important}
+#therapies .tcat:nth-child(6){--c:#FF5252 !important}
+#therapies .tcat:nth-child(7){--c:#3ED36B !important}
+#therapies .tcat:nth-child(8){--c:#FFB020 !important}
+#therapies .tcat:nth-child(9){--c:#F75C9E !important}
+#therapies .tcat:nth-child(10){--c:#2BC4DE !important}
+#therapies .tcat-ic{width:112px;height:112px;border:2.5px dashed var(--c,#38C6D9);color:var(--c,#38C6D9);background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.15),rgba(255,255,255,.04) 62%),rgba(255,255,255,.05);box-shadow:0 16px 30px -14px rgba(0,0,0,.65),0 0 26px -2px var(--c,#38C6D9),0 0 52px -10px var(--c,#38C6D9),inset 0 0 20px -9px var(--c,#38C6D9),inset 0 1px 0 rgba(255,255,255,.18);backdrop-filter:blur(8px) saturate(1.45);-webkit-backdrop-filter:blur(8px) saturate(1.45)}
+#therapies .tcat-ic svg{width:46px;height:46px;filter:drop-shadow(0 0 6px var(--c,#38C6D9))}
+#therapies .tcat:hover .tcat-ic,#therapies .tcat:focus-visible .tcat-ic{transform:translateY(-4px) scale(1.05);background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.2),rgba(255,255,255,.07) 62%),rgba(255,255,255,.09);box-shadow:0 20px 34px -14px rgba(0,0,0,.68),0 0 32px -4px var(--c,#38C6D9),inset 0 0 22px -8px var(--c,#38C6D9),inset 0 1px 0 rgba(255,255,255,.22)}
+#therapies .tcat-lbl{color:#F5F5FA;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+@media(max-width:860px){
+  #therapies .tcats-grid{grid-template-columns:repeat(3,1fr);gap:28px 10px}
+}
+@media(max-width:480px){
+  #therapies .tcat-ic{width:92px;height:92px}
+  #therapies .tcat-ic svg{width:40px;height:40px}
+  #therapies .tcat-lbl{font-size:.72rem}
+  #therapies .tcats-grid{gap:24px 8px}
+}
+@media (prefers-reduced-motion: reduce){
+  #therapies .tcat-ic{transition:none}
+  #therapies .tcat:hover .tcat-ic,#therapies .tcat:focus-visible .tcat-ic{transform:none}
+}
+</style>
 </head>
 <body>
 
@@ -771,8 +1557,9 @@ h1,h2,h3{color:var(--ink)}
         <a href="#home">Home</a>
         <a href="#about">About Us</a>
         <a href="#academics">Academics</a>
-        <a href="#therapies">Therapies</a>
+        <a class="nav-therapy" href="#therapies">Therapies</a>
         <a href="#approach">Our Approach</a>
+        <a href="#faculty">Faculty</a>
         <a href="#gallery">Gallery</a>
         <a href="#admissions">Admissions</a>
         <a href="#contact">Contact</a>
@@ -790,8 +1577,9 @@ h1,h2,h3{color:var(--ink)}
       <a href="#home">Home</a>
       <a href="#about">About Us</a>
       <a href="#academics">Academics</a>
-      <a href="#therapies">Therapies</a>
+      <a class="nav-therapy" href="#therapies">Therapies</a>
       <a href="#approach">Our Approach</a>
+      <a href="#faculty">Faculty</a>
       <a href="#gallery">Gallery</a>
       <a href="#admissions">Admissions</a>
       <a href="#contact">Contact</a>
@@ -892,7 +1680,6 @@ h1,h2,h3{color:var(--ink)}
         </div>
       </div>
     </div>
-    <div class="scroll-hint"><a href="#about"><span class="mouse"></span><span>Scroll to explore</span></a></div>
   </div>
 
   <!-- ABOUT -->
@@ -953,41 +1740,16 @@ h1,h2,h3{color:var(--ink)}
         <p>Schooling and academic support for Classes 2nd to 12th. Each stage has its own program, its own pace and its own goals — always with individual attention.</p>
       </div>
       <div class="prog-grid">
-        <article class="prog reveal">
-          <div class="prog-side"><span class="ic ic-gold" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B87F2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><span class="stage">Classes 2nd – 5th</span></div>
-          <div class="prog-main">
-          <h3>Primary Learning Program</h3>
-          <p>Building strong academic foundations and independent learning through personalized teaching, activity-based education and structured practice — with confidence in reading, writing, numbers and communication at the centre.</p>
-          <ul><li>English and language skills</li><li>Reading, writing and comprehension</li><li>Numbers and mathematics</li><li>Science and environmental studies</li><li>Handwriting and fine motor skills</li><li>Memory, attention and concentration</li><li>Creative activities</li><li>Communication and social skills</li></ul>
-          <a class="link-btn explore" href="#admissions" data-class="2nd Std">Explore Program →</a>
-          </div>
-        </article>
-        <article class="prog reveal">
-          <div class="prog-side"><span class="ic ic-mint" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#075E60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></span><span class="stage">Classes 6th – 8th</span></div>
-          <div class="prog-main">
-          <h3>Middle School Development Program</h3>
-          <p>Encouraging academic growth, critical thinking, communication and independent learning through structured lessons and personalized educational support.</p>
-          <ul><li>Subject-based learning</li><li>Mathematics and science</li><li>Language and communication</li><li>Logical reasoning</li><li>Study skills</li><li>Confidence building</li><li>Independent learning</li></ul>
-          <a class="link-btn explore" href="#admissions" data-class="6th Std">Explore Program →</a>
-          </div>
-        </article>
-        <article class="prog reveal">
-          <div class="prog-side"><span class="ic ic-gold" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B87F2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg></span><span class="stage">Classes 9th – 10th</span></div>
-          <div class="prog-main">
-          <h3>Secondary Education Program</h3>
-          <p>Supporting students through an important academic stage with structured subject learning, personalized guidance, examination preparation and confidence-building activities.</p>
-          <ul><li>Subject-focused education</li><li>Mathematics and science support</li><li>Language development</li><li>Examination preparation</li><li>Time management</li><li>Study planning</li><li>Academic confidence</li><li>Individualized remedial support</li></ul>
-          <a class="link-btn explore" href="#admissions" data-class="9th Std">Explore Program →</a>
-          </div>
-        </article>
-        <article class="prog reveal">
-          <div class="prog-side"><span class="ic ic-sky" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#102D50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z"/></svg></span><span class="stage">Classes 11th – 12th</span></div>
-          <div class="prog-main">
-          <h3>Senior Secondary Education Support</h3>
-          <p>Supporting senior students with personalized academic guidance, subject understanding, examination preparation and independent learning strategies.</p>
-          <ul><li>Subject-specific academic support</li><li>Concept clarification</li><li>Examination preparation</li><li>Study techniques</li><li>Time management</li><li>Career awareness</li><li>Independent learning</li></ul>
-          <a class="link-btn explore" href="#admissions" data-class="11th Std">Explore Program →</a>
-          </div>
+        <article class="prog reveal" style="grid-template-columns:1fr;justify-items:center;text-align:center">
+          <div class="prog-side" style="flex-direction:row;align-items:center;gap:16px"><span class="ic ic-gold" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B87F2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><span class="stage">Classes 2nd to 12th</span></div>
+          <p>Building strong academic foundations and independent learning through personalised teaching, activity-based education and structured practice — always with individual attention, and with confidence in reading, writing, numbers and communication at the centre.</p>
+          <ul style="text-align:left">
+            <li>English and language skills</li>
+            <li>Reading, writing and comprehension</li>
+            <li>Numbers and mathematics</li>
+            <li>Science and environmental studies</li>
+            <li>Handwriting and fine motor skills</li>
+          </ul>
         </article>
       </div>
     </div>
@@ -1094,7 +1856,7 @@ h1,h2,h3{color:var(--ink)}
           <span class="ic ic-mint" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#075E60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></span>
           <h3>Academic Support</h3>
           <p>Personalized educational support aligned with school curriculum and individual learning goals.</p>
-          <div class="more">Structured coaching for Classes 6th to 12th — with a dedicated focus on 10th Std — covering concepts, homework habits and examination confidence, class by class.</div>
+          <div class="more">Structured coaching for Classes 2nd to 12th — covering concepts, homework habits and examination confidence, class by class.</div>
           <button class="link-btn learn-more" type="button" aria-expanded="false">Learn More →</button>
         </article>
         <article class="svc glass reveal" style="display:flex;flex-direction:column;justify-content:center;background:linear-gradient(150deg,#065F5C,#0B2A4A);border-color:#0B2A4A">
@@ -1178,6 +1940,99 @@ h1,h2,h3{color:var(--ink)}
     </div>
   </section>
 
+  <!-- FACULTY -->
+  <section id="faculty" style="background:linear-gradient(180deg,transparent,var(--bg2) 18%,var(--bg2) 82%,transparent)">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker">Our Faculty</span>
+        <h2>Meet Our Faculty</h2>
+        <p>The therapists, special educators and teachers who work with your child every day at Dheemahi.</p>
+      </div>
+      <div class="fgrid">
+        <article class="fcard glass reveal">
+          <div class="fphoto"><img src="assets/img-23.jpg" alt="Portrait of B S Chickmath, administration and parent coordination at Dheemahi Academy" loading="lazy" decoding="async" /></div>
+          <div class="fbody">
+            <span class="frole">Administration &amp; Parent Coordination</span>
+            <h3>B S Chickmath</h3>
+            <div class="fmeta">
+              <div class="frow"><span class="flabel">Education</span><span class="fval">BE, MBA</span></div>
+              <div class="frow"><span class="flabel">Experience</span><span class="fval">15 Years</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="fcard fcard-head glass reveal">
+          <div class="fphoto">
+            <span class="fhead-badge">Head of the Institute · DTLA</span>
+            <img src="assets/img-24.jpg" alt="Portrait of Himabindu B Chickmath, Head of the Institute at Dheemahi Academy" loading="lazy" decoding="async" />
+          </div>
+          <div class="fbody">
+            <span class="frole">Special Educator/Teacher</span>
+            <h3>Himabindu B Chickmath</h3>
+            <div class="fmeta">
+              <div class="frow"><span class="flabel">Education</span><span class="fval">BSc, MCA</span></div>
+              <div class="frow"><span class="flabel">Experience</span><span class="fval">8 Years</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="fcard glass reveal">
+          <div class="fphoto"><img src="assets/img-25.jpg" alt="Portrait of Gopal D, therapist at Dheemahi Academy" loading="lazy" decoding="async" /></div>
+          <div class="fbody">
+            <span class="frole">Therapist · OT &amp; ST</span>
+            <h3>Gopal D</h3>
+            <div class="fmeta">
+              <div class="frow"><span class="flabel">Education</span><span class="fval">Msc Aslp</span></div>
+              <div class="frow"><span class="flabel">Experience</span><span class="fval">15 years</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="fcard glass reveal">
+          <div class="fphoto"><img src="assets/img-26.jpg" alt="Portrait of Asra mohammadi, assistant special teacher at Dheemahi Academy" loading="lazy" decoding="async" /></div>
+          <div class="fbody">
+            <span class="frole">Asst. Special Teacher</span>
+            <h3>Asra mohammadi</h3>
+            <div class="fmeta">
+              <div class="frow"><span class="flabel">Education</span><span class="fval">B A</span></div>
+              <div class="frow"><span class="flabel">Experience</span><span class="fval">3 Years</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="fcard glass reveal">
+          <div class="fphoto"><img src="assets/img-27.jpg" alt="Portrait of M. Krishnaiah, therapist at Dheemahi Academy" loading="lazy" decoding="async" /></div>
+          <div class="fbody">
+            <span class="frole">Therapist · OT &amp; ST</span>
+            <h3>M. Krishnaiah</h3>
+            <div class="fmeta">
+              <div class="frow"><span class="flabel">Education</span><span class="fval">B. Sc (ASLP)</span></div>
+              <div class="frow"><span class="flabel">Experience</span><span class="fval">08 Years</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="fcard glass reveal">
+          <div class="fphoto"><img src="assets/img-28.jpg" alt="Portrait of Saniya, assistant special teacher at Dheemahi Academy" loading="lazy" decoding="async" /></div>
+          <div class="fbody">
+            <span class="frole">Asst. Special Teacher</span>
+            <h3>Saniya</h3>
+            <div class="fmeta">
+              <div class="frow"><span class="flabel">Education</span><span class="fval">B Com.</span></div>
+              <div class="frow"><span class="flabel">Experience</span><span class="fval">1 year</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="fcard glass reveal">
+          <div class="fphoto"><img src="assets/img-29.jpg" alt="Portrait of Asra mohammadi, assistant special teacher at Dheemahi Academy" loading="lazy" decoding="async" /></div>
+          <div class="fbody">
+            <span class="frole">Asst. Special Teacher</span>
+            <h3>Asra mohammadi</h3>
+            <div class="fmeta">
+              <div class="frow"><span class="flabel">Education</span><span class="fval">B Com</span></div>
+              <div class="frow"><span class="flabel">Experience</span><span class="fval">2 Years</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- GALLERY -->
   <section id="gallery" style="background:linear-gradient(180deg,transparent,var(--bg2) 18%,var(--bg2) 82%,transparent)">
     <div class="wrap">
@@ -1186,11 +2041,11 @@ h1,h2,h3{color:var(--ink)}
         <h2>Real Moments at Dheemahi</h2>
         <p id="galleryIntro">Real photographs from the academy itself — classroom art, group learning and celebrations with our students and teachers. Tap any photo to view it larger. For the latest photos and reels, follow <a href="https://www.instagram.com/dheemahiacademy" target="_blank" rel="noopener">@dheemahiacademy on Instagram</a>.</p>
       </div>
-      <div class="gal reveal">
-        <figure class="tall" data-cat="classroom" data-cap="A child holding up a coloured Indian flag drawing in class"><img src="assets/img-23.jpg" alt="A young child in a red outfit proudly holding up a coloured Indian flag drawing in the classroom at Dheemahi Academy" loading="lazy" style="object-position:center 38%" /><figcaption>Showing his coloured Indian flag drawing</figcaption></figure>
-        <figure class="tall" data-cat="classroom" data-cap="An older student colouring the Indian flag at his desk"><img src="assets/img-24.jpg" alt="An older student in an orange shirt colouring an Indian flag drawing at his desk at Dheemahi Academy" loading="lazy" style="object-position:center 32%" /><figcaption>Colouring the Indian flag at his desk</figcaption></figure>
-        <figure class="tall" data-cat="projects" data-cap="Measurement Park — a student's science model on display at Dheemahi Academy"><img src="assets/img-25.jpg" alt="A student's Measurement Park science model on display at Dheemahi Academy, with students looking on" loading="lazy" style="object-position:center 55%" /><figcaption>Measurement Park — a student's science model</figcaption></figure>
-        <figure class="tall" data-cat="events" data-cap="Felicitation ceremony at the academy"><img src="assets/img-26.jpg" alt="A felicitation ceremony at Dheemahi Academy, with a teacher being honoured with a shawl and flowers" loading="lazy" style="object-position:center 45%" /><figcaption>Felicitation at the academy</figcaption></figure>
+      <div class="gal">
+        <figure class="tall" data-cat="classroom" data-cap="A child holding up a coloured Indian flag drawing in class"><img src="assets/img-30.jpg" alt="A young child in a red outfit proudly holding up a coloured Indian flag drawing in the classroom at Dheemahi Academy" loading="lazy" style="object-position:center 38%" /><figcaption>Showing his coloured Indian flag drawing</figcaption></figure>
+        <figure class="tall" data-cat="classroom" data-cap="An older student colouring the Indian flag at his desk"><img src="assets/img-31.jpg" alt="An older student in an orange shirt colouring an Indian flag drawing at his desk at Dheemahi Academy" loading="lazy" style="object-position:center 32%" /><figcaption>Colouring the Indian flag at his desk</figcaption></figure>
+        <figure class="tall" data-cat="projects" data-cap="Measurement Park — a student's science model on display at Dheemahi Academy"><img src="assets/img-32.jpg" alt="A student's Measurement Park science model on display at Dheemahi Academy, with students looking on" loading="lazy" style="object-position:center 55%" /><figcaption>Measurement Park — a student's science model</figcaption></figure>
+        <figure class="tall" data-cat="events" data-cap="Felicitation ceremony at the academy"><img src="assets/img-33.jpg" alt="A felicitation ceremony at Dheemahi Academy, with a teacher being honoured with a shawl and flowers" loading="lazy" style="object-position:center 45%" /><figcaption>Felicitation at the academy</figcaption></figure>
       </div>
     </div>
   </section>
@@ -1205,49 +2060,49 @@ h1,h2,h3{color:var(--ink)}
       </div>
       <div class="vfeed">
         <article class="vcard glass reveal">
-          <div class="vstage"><video preload="none" playsinline poster="assets/img-27.jpg" src="videos/dheemahi-summer-promo.mp4" aria-label="Dheemahi summer programme video — worried about your child's studies this summer?"></video><button type="button" class="vplay" aria-label="Play video with sound: Worried About Your Child's Studies This Summer?"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
+          <div class="vstage"><video preload="none" playsinline poster="assets/img-34.jpg" src="videos/dheemahi-summer-promo.mp4" aria-label="Dheemahi summer programme video — worried about your child's studies this summer?"></video><button type="button" class="vplay" aria-label="Play video with sound: Worried About Your Child's Studies This Summer?"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
           <div class="vcard-bar">
             <div><b>Worried About Your Child's Studies This Summer?</b><span>Our summer programme — learning support with care.</span></div>
             <span class="vdur">0:54</span>
           </div>
         </article>
         <article class="vcard glass reveal">
-          <div class="vstage"><video preload="none" playsinline poster="assets/img-28.jpg" src="videos/dheemahi-handwriting.mp4" aria-label="A child practising handwriting at Dheemahi Academy"></video><button type="button" class="vplay" aria-label="Play video with sound: Handwriting Practice"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
+          <div class="vstage"><video preload="none" playsinline poster="assets/img-35.jpg" src="videos/dheemahi-handwriting.mp4" aria-label="A child practising handwriting at Dheemahi Academy"></video><button type="button" class="vplay" aria-label="Play video with sound: Handwriting Practice"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
           <div class="vcard-bar">
             <div><b>Handwriting Practice</b><span>Building neat, confident writing, one letter at a time.</span></div>
             <span class="vdur">0:11</span>
           </div>
         </article>
         <article class="vcard glass reveal">
-          <div class="vstage"><video preload="none" playsinline poster="assets/img-29.jpg" src="videos/dheemahi-colouring.mp4" aria-label="A child colouring a vegetables worksheet at Dheemahi Academy"></video><button type="button" class="vplay" aria-label="Play video with sound: Colouring Time"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
+          <div class="vstage"><video preload="none" playsinline poster="assets/img-36.jpg" src="videos/dheemahi-colouring.mp4" aria-label="A child colouring a vegetables worksheet at Dheemahi Academy"></video><button type="button" class="vplay" aria-label="Play video with sound: Colouring Time"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
           <div class="vcard-bar">
             <div><b>Colouring Time</b><span>Colouring a vegetables worksheet — focus, grip and joy.</span></div>
             <span class="vdur">0:13</span>
           </div>
         </article>
         <article class="vcard glass reveal">
-          <div class="vstage"><video preload="none" playsinline poster="assets/img-30.jpg" src="videos/dheemahi-cone-walk.mp4" aria-label="A child walking between cones in a motor activity at Dheemahi Academy"></video><button type="button" class="vplay" aria-label="Play video with sound: Walking Between the Cones"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
+          <div class="vstage"><video preload="none" playsinline poster="assets/img-37.jpg" src="videos/dheemahi-cone-walk.mp4" aria-label="A child walking between cones in a motor activity at Dheemahi Academy"></video><button type="button" class="vplay" aria-label="Play video with sound: Walking Between the Cones"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
           <div class="vcard-bar">
             <div><b>Walking Between the Cones</b><span>Balance and coordination through a fun motor activity.</span></div>
             <span class="vdur">0:04</span>
           </div>
         </article>
         <article class="vcard glass reveal">
-          <div class="vstage"><video preload="none" playsinline poster="assets/img-31.jpg" src="videos/dheemahi-hurdle-jump.mp4" aria-label="A child jumping hurdles at Dheemahi Academy"></video><button type="button" class="vplay" aria-label="Play video with sound: Hurdle Jumps"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
+          <div class="vstage"><video preload="none" playsinline poster="assets/img-38.jpg" src="videos/dheemahi-hurdle-jump.mp4" aria-label="A child jumping hurdles at Dheemahi Academy"></video><button type="button" class="vplay" aria-label="Play video with sound: Hurdle Jumps"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
           <div class="vcard-bar">
             <div><b>Hurdle Jumps</b><span>Jumping hurdles — strength, timing and confidence.</span></div>
             <span class="vdur">0:09</span>
           </div>
         </article>
         <article class="vcard glass reveal">
-          <div class="vstage"><video preload="none" playsinline poster="assets/img-32.jpg" src="videos/dheemahi-therapy-toys.mp4" aria-label="The Dheemahi therapy room with learning toys and the Dheemahi Therapy board"></video><button type="button" class="vplay" aria-label="Play video with sound: Inside Our Therapy Room"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
+          <div class="vstage"><video preload="none" playsinline poster="assets/img-39.jpg" src="videos/dheemahi-therapy-toys.mp4" aria-label="The Dheemahi therapy room with learning toys and the Dheemahi Therapy board"></video><button type="button" class="vplay" aria-label="Play video with sound: Inside Our Therapy Room"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
           <div class="vcard-bar">
             <div><b>Inside Our Therapy Room</b><span>A look at our therapy room and learning toys.</span></div>
             <span class="vdur">0:13</span>
           </div>
         </article>
         <article class="vcard glass reveal">
-          <div class="vstage"><video preload="none" playsinline poster="assets/img-33.jpg" src="videos/dheemahi-therapy-room.mp4" aria-label="The Dheemahi therapy room setup with a sensory play mat and tunnel"></video><button type="button" class="vplay" aria-label="Play video with sound: Sensory Play Corner"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
+          <div class="vstage"><video preload="none" playsinline poster="assets/img-40.jpg" src="videos/dheemahi-therapy-room.mp4" aria-label="The Dheemahi therapy room setup with a sensory play mat and tunnel"></video><button type="button" class="vplay" aria-label="Play video with sound: Sensory Play Corner"><span class="vplay-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vplay-txt">Tap to play</span></button></div>
           <div class="vcard-bar">
             <div><b>Sensory Play Corner</b><span>Our sensory play mat and tunnel, ready for therapy play.</span></div>
             <span class="vdur">0:04</span>
@@ -1304,7 +2159,7 @@ h1,h2,h3{color:var(--ink)}
           </div>
           <a class="btn btn-wa" style="margin-top:22px" href="https://wa.me/919902711588?text=Hello%20Dheemahi%20Academy%2C%20I%20want%20admission%20details%20for%202026-27." target="_blank" rel="noopener">Enquire on WhatsApp</a>
           <figure class="side-photo">
-            <img src="assets/img-34.jpg" alt="Four Dheemahi Academy children holding hands with their teacher in the academy hallway" loading="lazy" style="aspect-ratio:4/4.2;object-position:center 28%" />
+            <img src="assets/img-41.jpg" alt="Four Dheemahi Academy children holding hands with their teacher in the academy hallway" loading="lazy" style="aspect-ratio:4/4.2;object-position:center 28%" />
             <figcaption class="hand">Holding hands, learning together — every child belongs here.</figcaption>
           </figure>
         </div>
@@ -1370,7 +2225,7 @@ h1,h2,h3{color:var(--ink)}
         </details>
         <details class="faq glass">
           <summary>Which classes do you support?</summary>
-          <p>We support Classes 2nd to 12th — primary, middle school and secondary schooling, with structured coaching and academic support at every stage and a dedicated focus on 10th Std.</p>
+          <p>We support Classes 2nd to 12th, with structured coaching and academic support at every stage.</p>
         </details>
         <details class="faq glass">
           <summary>My child needs therapy more than regular classes. Can you help?</summary>
@@ -1460,6 +2315,7 @@ h1,h2,h3{color:var(--ink)}
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About Us</a></li>
           <li><a href="#approach">Our Approach</a></li>
+          <li><a href="#faculty">Faculty</a></li>
           <li><a href="#gallery">Gallery</a></li>
           <li><a href="#admissions">Admissions 2026–27</a></li>
           <li><a href="#faq">Common Questions</a></li>
@@ -1469,10 +2325,7 @@ h1,h2,h3{color:var(--ink)}
       <div>
         <h4>Programs &amp; Therapies</h4>
         <ul>
-          <li><a href="#academics">Classes 2nd – 5th</a></li>
-          <li><a href="#academics">Classes 6th – 8th</a></li>
-          <li><a href="#academics">Classes 9th – 10th</a></li>
-          <li><a href="#academics">Classes 11th – 12th</a></li>
+          <li><a href="#academics">Classes 2nd to 12th</a></li>
           <li><a href="#therapies">Occupational Therapy</a></li>
           <li><a href="#therapies">Speech &amp; Language Therapy</a></li>
           <li><a href="#therapies">All Therapy Services</a></li>
@@ -1501,8 +2354,11 @@ h1,h2,h3{color:var(--ink)}
 </div>
 
 <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <span class="lb-count" id="lbCount" aria-hidden="true"></span>
   <button id="lbClose" aria-label="Close photo viewer">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
   <img id="lbImg" alt="" />
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button>
   <div class="cap" id="lbCap"></div>
 </div>
 
@@ -1694,10 +2550,13 @@ h1,h2,h3{color:var(--ink)}
     window.location.href = 'mailto:Tungabhadhraedu@gmail.com?subject=' + encodeURIComponent('Contact enquiry — Dheemahi Academy') + '&body=' + encodeURIComponent(text);
   });
 
-  // ---- Gallery lightbox ----
+  // ---- Gallery lightbox (smooth open / close, prev / next, swipe) ----
   var lb = document.getElementById('lightbox');
   var lbImg = document.getElementById('lbImg');
   var lbCap = document.getElementById('lbCap');
+  var lbCount = document.getElementById('lbCount');
+  var galFigs = Array.prototype.slice.call(document.querySelectorAll('.gal figure'));
+  var lbFig = null;
   var KN_CAPS = {
     "Measurement Park — a student's science model on display at Dheemahi Academy": "ಮೆಜರ್‌ಮೆಂಟ್ ಪಾರ್ಕ್ — ಧೀಮಾಹಿ ಅಕಾಡೆಮಿಯಲ್ಲಿ ಪ್ರದರ್ಶನದಲ್ಲಿರುವ ವಿದ್ಯಾರ್ಥಿಯ ವಿಜ್ಞಾನ ಮಾದರಿ",
     "Students and teachers together on the academy steps": "ಅಕಾಡೆಮಿಯ ಮೆಟ್ಟಿಲುಗಳ ಮೇಲೆ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಶಿಕ್ಷಕರು ಒಟ್ಟಿಗೆ",
@@ -1710,25 +2569,91 @@ h1,h2,h3{color:var(--ink)}
     "An older student colouring the Indian flag at his desk": "ತನ್ನ ಮೇಜಿನ ಬಳಿ ಭಾರತದ ಧ್ವಜಕ್ಕೆ ಬಣ್ಣ ಹಾಕುತ್ತಿರುವ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿ",
     "Children holding hands with their teacher in the academy hallway": "ಅಕಾಡೆಮಿಯ ಕಾರಿಡಾರ್‌ನಲ್ಲಿ ತಮ್ಮ ಶಿಕ್ಷಕರೊಂದಿಗೆ ಕೈ ಹಿಡಿದಿರುವ ಮಕ್ಕಳು"
   };
-  document.querySelectorAll('.gal figure').forEach(function(fig){
+  function lbVisible(){ return galFigs.filter(function(f){ return !f.classList.contains('hide'); }); }
+  function lbCaption(fig){
+    var cap = fig.getAttribute('data-cap') || '';
+    return (document.documentElement.getAttribute('lang') === 'kn' && KN_CAPS[cap]) ? KN_CAPS[cap] : cap;
+  }
+  function showLb(fig, dir){
+    lbFig = fig;
+    var img = fig.querySelector('img');
+    lbImg.src = img.src; lbImg.alt = img.alt;
+    lbCap.textContent = lbCaption(fig);
+    var vis = lbVisible();
+    if(lbCount) lbCount.textContent = (vis.indexOf(fig) + 1) + ' / ' + vis.length;
+    if(dir){
+      lbImg.classList.remove('lb-in-next', 'lb-in-prev');
+      void lbImg.offsetWidth; /* restart the slide animation */
+      lbImg.classList.add(dir > 0 ? 'lb-in-next' : 'lb-in-prev');
+    }
+    /* preload neighbours so stepping feels instant */
+    var i = vis.indexOf(fig);
+    [vis[i - 1], vis[i + 1]].forEach(function(nf){
+      if(nf){ var pre = new Image(); pre.src = nf.querySelector('img').src; }
+    });
+  }
+  function stepLb(dir){
+    if(lb.classList.contains('closing')) return;
+    var vis = lbVisible();
+    if(!vis.length || !lbFig) return;
+    var i = vis.indexOf(lbFig);
+    showLb(vis[(i + dir + vis.length) % vis.length], dir);
+  }
+  galFigs.forEach(function(fig){
     fig.setAttribute('tabindex','0');
     fig.setAttribute('role','button');
     fig.setAttribute('aria-label','View photo larger: ' + (fig.getAttribute('data-cap') || ''));
     function openLb(){
-      var img = fig.querySelector('img');
-      lbImg.src = img.src; lbImg.alt = img.alt;
-      var cap = fig.getAttribute('data-cap') || '';
-      lbCap.textContent = (document.documentElement.getAttribute('lang') === 'kn' && KN_CAPS[cap]) ? KN_CAPS[cap] : cap;
+      clearTimeout(lbCloseTimer);
+      lb.classList.remove('closing');
+      showLb(fig, 0);
       lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
       document.getElementById('lbClose').focus();
     }
     fig.addEventListener('click', openLb);
     fig.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openLb(); } });
   });
-  function closeLb(){ lb.classList.remove('open'); }
+  var lbCloseTimer = null;
+  var lbAnimMs = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 370;
+  function closeLb(){
+    if(!lb.classList.contains('open') || lb.classList.contains('closing')) return;
+    lb.classList.add('closing');
+    document.body.style.overflow = '';
+    lbCloseTimer = setTimeout(function(){
+      lb.classList.remove('open', 'closing');
+      if(lbFig) lbFig.focus();
+    }, lbAnimMs);
+  }
   document.getElementById('lbClose').addEventListener('click', closeLb);
+  document.getElementById('lbPrev').addEventListener('click', function(){ stepLb(-1); });
+  document.getElementById('lbNext').addEventListener('click', function(){ stepLb(1); });
   lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLb(); });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape') closeLb();
+    else if(e.key === 'ArrowLeft'){ e.preventDefault(); stepLb(-1); }
+    else if(e.key === 'ArrowRight'){ e.preventDefault(); stepLb(1); }
+  });
+  var lbTouchX = null;
+  lb.addEventListener('touchstart', function(e){ lbTouchX = e.changedTouches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function(e){
+    if(lbTouchX === null) return;
+    var dx = e.changedTouches[0].clientX - lbTouchX;
+    lbTouchX = null;
+    if(Math.abs(dx) > 42) stepLb(dx < 0 ? 1 : -1);
+  }, { passive: true });
+
+  // ---- Gallery reveal: photos rise in one by one as they scroll into view ----
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    galFigs.forEach(function(f, i){ f.style.setProperty('--gd', (i % 4) * 85 + 'ms'); });
+    var galIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('gin'); galIO.unobserve(en.target); }
+      });
+    }, { threshold: .15, rootMargin: '0px 0px -5% 0px' });
+    galFigs.forEach(function(f){ galIO.observe(f); });
+  }
 
   // ---- Videos ----
   // The hero-slide video is a silent background loop: autoplay, muted, no controls.
@@ -1778,6 +2703,7 @@ h1,h2,h3{color:var(--ink)}
     "About Us": "ನಮ್ಮ ಬಗ್ಗೆ",
     "Academics": "ಶೈಕ್ಷಣಿಕ",
     "Therapies": "ಚಿಕಿತ್ಸೆಗಳು",
+    "Back to Home": "ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ",
     "Our Approach": "ನಮ್ಮ ವಿಧಾನ",
     "Gallery": "ಗ್ಯಾಲರಿ",
     "Admissions": "ಪ್ರವೇಶ",
@@ -1800,7 +2726,6 @@ h1,h2,h3{color:var(--ink)}
     "Book an Admission Enquiry": "ಪ್ರವೇಶ ವಿಚಾರಣೆ ಬುಕ್ ಮಾಡಿ",
     "Every Child Has a Different Learning Journey.": "ಪ್ರತಿಯೊಂದು ಮಗುವಿನ ಕಲಿಕೆಯ ಪಯಣವೂ ವಿಭಿನ್ನವಾಗಿದೆ.",
     "We make it meaningful and successful — with education, therapy and care growing together, like branches of one tree.": "ಶಿಕ್ಷಣ, ಚಿಕಿತ್ಸೆ ಮತ್ತು ಕಾಳಜಿ ಒಂದೇ ಮರದ ಕೊಂಬೆಗಳಂತೆ ಒಟ್ಟಿಗೆ ಬೆಳೆಯುತ್ತಾ, ನಾವು ಆ ಪಯಣವನ್ನು ಅರ್ಥಪೂರ್ಣ ಮತ್ತು ಯಶಸ್ವಿಯನ್ನಾಗಿ ಮಾಡುತ್ತೇವೆ.",
-    "Scroll to explore": "ನೋಡಲು ಸ್ಕ್ರಾಲ್ ಮಾಡಿ",
     "About Dheemahi": "ಧೀಮಾಹಿ ಬಗ್ಗೆ",
     "A Place Where Every Ability Matters.": "ಪ್ರತಿಯೊಂದು ಸಾಮರ್ಥ್ಯವೂ ಮುಖ್ಯವಾಗಿರುವ ಸ್ಥಳ.",
     "Dheemahi Therapy and Schooling Academy, under Tungabhadra Educational Trust, is dedicated to creating an inclusive learning environment where children receive education, therapy and personal attention according to their individual needs.": "ತುಂಗಭದ್ರಾ ಶೈಕ್ಷಣಿಕ ಟ್ರಸ್ಟ್ ಅಡಿಯಲ್ಲಿರುವ ಧೀಮಾಹಿ ಥೆರಪಿ ಮತ್ತು ಸ್ಕೂಲಿಂಗ್ ಅಕಾಡೆಮಿ, ಮಕ್ಕಳು ತಮ್ಮ ವೈಯಕ್ತಿಕ ಅಗತ್ಯಗಳಿಗೆ ತಕ್ಕಂತೆ ಶಿಕ್ಷಣ, ಚಿಕಿತ್ಸೆ ಮತ್ತು ವೈಯಕ್ತಿಕ ಗಮನ ಪಡೆಯುವ ಸಮಾವೇಶಿ ಕಲಿಕಾ ಪರಿಸರವನ್ನು ಸೃಷ್ಟಿಸಲು ಸಮರ್ಪಿತವಾಗಿದೆ.",
@@ -1821,34 +2746,7 @@ h1,h2,h3{color:var(--ink)}
     "Academic, physical, emotional and social growth — together.": "ಶೈಕ್ಷಣಿಕ, ದೈಹಿಕ, ಭಾವನಾತ್ಮಕ ಮತ್ತು ಸಾಮಾಜಿಕ ಬೆಳವಣಿಗೆ — ಒಟ್ಟಿಗೆ.",
     "Academic Programs": "ಶೈಕ್ಷಣಿಕ ಕಾರ್ಯಕ್ರಮಗಳು",
     "Class-Wise Education, Personalised at Every Stage": "ಪ್ರತಿ ಹಂತದಲ್ಲೂ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ತರಗತಿವಾರು ಶಿಕ್ಷಣ",
-    "From first steps in early childhood to senior secondary support, each stage has its own program, its own pace and its own goals — always with individual attention.": "ಬಾಲ್ಯದ ಮೊದಲ ಹೆಜ್ಜೆಗಳಿಂದ ಹಿರಿಯ ಮಾಧ್ಯಮಿಕ ಬೆಂಬಲದವರೆಗೆ, ಪ್ರತಿ ಹಂತಕ್ಕೂ ಅದರದ್ದೇ ಕಾರ್ಯಕ್ರಮ, ಅದರದ್ದೇ ವೇಗ ಮತ್ತು ಅದರದ್ದೇ ಗುರಿಗಳಿವೆ — ಯಾವಾಗಲೂ ವೈಯಕ್ತಿಕ ಗಮನದೊಂದಿಗೆ.",
     "Schooling and academic support for Classes 2nd to 12th. Each stage has its own program, its own pace and its own goals — always with individual attention.": "2ನೇ ತರಗತಿಯಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ ಶಾಲಾ ಶಿಕ್ಷಣ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲ. ಪ್ರತಿ ಹಂತಕ್ಕೂ ಅದರದ್ದೇ ಕಾರ್ಯಕ್ರಮ, ಅದರದ್ದೇ ವೇಗ ಮತ್ತು ಅದರದ್ದೇ ಗುರಿಗಳಿವೆ — ಯಾವಾಗಲೂ ವೈಯಕ್ತಿಕ ಗಮನದೊಂದಿಗೆ.",
-    "Classes 2nd – 5th": "ತರಗತಿಗಳು 2 – 5",
-    "Primary Learning Program": "ಪ್ರಾಥಮಿಕ ಕಲಿಕಾ ಕಾರ್ಯಕ್ರಮ",
-    "Building strong academic foundations and independent learning through personalized teaching, activity-based education and structured practice — with confidence in reading, writing, numbers and communication at the centre.": "ವೈಯಕ್ತಿಕ ಬೋಧನೆ, ಚಟುವಟಿಕೆ ಆಧಾರಿತ ಶಿಕ್ಷಣ ಮತ್ತು ರಚನಾತ್ಮಕ ಅಭ್ಯಾಸದ ಮೂಲಕ ಬಲವಾದ ಶೈಕ್ಷಣಿಕ ಅಡಿಪಾಯ ಮತ್ತು ಸ್ವತಂತ್ರ ಕಲಿಕೆಯನ್ನು ನಿರ್ಮಿಸುವುದು — ಓದು, ಬರವಣಿಗೆ, ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಸಂವಹನದಲ್ಲಿನ ಆತ್ಮವಿಶ್ವಾಸವೇ ಕೇಂದ್ರಬಿಂದು.",
-    "English and language skills": "ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಭಾಷಾ ಕೌಶಲಗಳು",
-    "Reading, writing and comprehension": "ಓದು, ಬರವಣಿಗೆ ಮತ್ತು ಗ್ರಹಿಕೆ",
-    "Numbers and mathematics": "ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಗಣಿತ",
-    "Memory, attention and concentration": "ನೆನಪು, ಗಮನ ಮತ್ತು ಏಕಾಗ್ರತೆ",
-    "Nursery – UKG": "ನರ್ಸರಿ – ಯುಕೆಜಿ",
-    "Early Childhood Development": "ಬಾಲ್ಯದ ಆರಂಭಿಕ ಬೆಳವಣಿಗೆ",
-    "Building strong foundations through playful learning, communication, sensory exploration, social interaction and early developmental activities.": "ಆಟದ ಮೂಲಕ ಕಲಿಕೆ, ಸಂವಹನ, ಇಂದ್ರಿಯ ಅನ್ವೇಷಣೆ, ಸಾಮಾಜಿಕ ಸಂವಹನ ಮತ್ತು ಆರಂಭಿಕ ಬೆಳವಣಿಗೆಯ ಚಟುವಟಿಕೆಗಳ ಮೂಲಕ ಬಲವಾದ ಅಡಿಪಾಯಗಳನ್ನು ನಿರ್ಮಿಸುವುದು.",
-    "Classes 1st – 2nd": "ತರಗತಿಗಳು 1 – 2",
-    "Foundation Learning Program": "ಅಡಿಪಾಯ ಕಲಿಕಾ ಕಾರ್ಯಕ್ರಮ",
-    "Helping children develop essential academic foundations through personalized teaching, interactive activities and structured learning. We focus on building confidence in reading, writing, numbers, communication and everyday learning skills.": "ವೈಯಕ್ತಿಕ ಬೋಧನೆ, ಸಂವಾದಾತ್ಮಕ ಚಟುವಟಿಕೆಗಳು ಮತ್ತು ರಚನಾತ್ಮಕ ಕಲಿಕೆಯ ಮೂಲಕ ಮಕ್ಕಳು ಅಗತ್ಯ ಶೈಕ್ಷಣಿಕ ಅಡಿಪಾಯಗಳನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುವುದು. ಓದು, ಬರವಣಿಗೆ, ಸಂಖ್ಯೆಗಳು, ಸಂವಹನ ಮತ್ತು ದೈನಂದಿನ ಕಲಿಕೆಯ ಕೌಶಲಗಳಲ್ಲಿ ಆತ್ಮವಿಶ್ವಾಸ ಬೆಳೆಸುವುದರ ಮೇಲೆ ನಾವು ಗಮನ ಹರಿಸುತ್ತೇವೆ.",
-    "Classes 3rd – 5th": "ತರಗತಿಗಳು 3 – 5",
-    "Primary Learning Development": "ಪ್ರಾಥಮಿಕ ಕಲಿಕಾ ಬೆಳವಣಿಗೆ",
-    "Strengthening academic understanding and independent learning through activity-based education, individual attention and supportive teaching strategies.": "ಚಟುವಟಿಕೆ ಆಧಾರಿತ ಶಿಕ್ಷಣ, ವೈಯಕ್ತಿಕ ಗಮನ ಮತ್ತು ಬೆಂಬಲದಾಯಕ ಬೋಧನಾ ತಂತ್ರಗಳ ಮೂಲಕ ಶೈಕ್ಷಣಿಕ ಅರ್ಥಗ್ರಹಿಕೆ ಮತ್ತು ಸ್ವತಂತ್ರ ಕಲಿಕೆಯನ್ನು ಬಲಪಡಿಸುವುದು.",
-    "Classes 6th – 8th": "ತರಗತಿಗಳು 6 – 8",
-    "Middle School Development Program": "ಮಾಧ್ಯಮಿಕ ಶಾಲಾ ಬೆಳವಣಿಗೆ ಕಾರ್ಯಕ್ರಮ",
-    "Encouraging academic growth, critical thinking, communication and independent learning through structured lessons and personalized educational support.": "ರಚನಾತ್ಮಕ ಪಾಠಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲದ ಮೂಲಕ ಶೈಕ್ಷಣಿಕ ಬೆಳವಣಿಗೆ, ವಿಮರ್ಶಾತ್ಮಕ ಚಿಂತನೆ, ಸಂವಹನ ಮತ್ತು ಸ್ವತಂತ್ರ ಕಲಿಕೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
-    "Classes 9th – 10th": "ತರಗತಿಗಳು 9 – 10",
-    "Secondary Education Program": "ಮಾಧ್ಯಮಿಕ ಶಿಕ್ಷಣ ಕಾರ್ಯಕ್ರಮ",
-    "Supporting students through an important academic stage with structured subject learning, personalized guidance, examination preparation and confidence-building activities.": "ರಚನಾತ್ಮಕ ವಿಷಯ ಕಲಿಕೆ, ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನ, ಪರೀಕ್ಷಾ ತಯಾರಿ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸ ಬೆಳೆಸುವ ಚಟುವಟಿಕೆಗಳೊಂದಿಗೆ ಪ್ರಮುಖ ಶೈಕ್ಷಣಿಕ ಹಂತದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಬೆಂಬಲ ನೀಡುವುದು.",
-    "Classes 11th – 12th": "ತರಗತಿಗಳು 11 – 12",
-    "Senior Secondary Education Support": "ಹಿರಿಯ ಮಾಧ್ಯಮಿಕ ಶಿಕ್ಷಣ ಬೆಂಬಲ",
-    "Supporting senior students with personalized academic guidance, subject understanding, examination preparation and independent learning strategies.": "ವೈಯಕ್ತಿಕ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶನ, ವಿಷಯದ ಅರ್ಥಗ್ರಹಿಕೆ, ಪರೀಕ್ಷಾ ತಯಾರಿ ಮತ್ತು ಸ್ವತಂತ್ರ ಕಲಿಕಾ ತಂತ್ರಗಳೊಂದಿಗೆ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಬೆಂಬಲ ನೀಡುವುದು.",
-    "Explore Program →": "ಕಾರ್ಯಕ್ರಮ ನೋಡಿ →",
     "Specialized Therapy Services": "ವಿಶೇಷ ಚಿಕಿತ್ಸಾ ಸೇವೆಗಳು",
     "Therapy That Meets Your Child Where They Are": "ನಿಮ್ಮ ಮಗು ಇರುವಲ್ಲಿಂದಲೇ ಆರಂಭವಾಗುವ ಚಿಕಿತ್ಸೆ",
     "Ten specialised services, one coordinated team — each plan designed around your child's individual needs and reviewed with you as they progress.": "ಹತ್ತು ವಿಶೇಷ ಸೇವೆಗಳು, ಒಂದು ಸಮನ್ವಯಿತ ತಂಡ — ಪ್ರತಿ ಯೋಜನೆಯೂ ನಿಮ್ಮ ಮಗುವಿನ ವೈಯಕ್ತಿಕ ಅಗತ್ಯಗಳಿಗೆ ತಕ್ಕಂತೆ ರೂಪುಗೊಂಡಿದ್ದು, ಪ್ರಗತಿಯಂತೆ ನಿಮ್ಮೊಂದಿಗೆ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ.",
@@ -1977,9 +2875,6 @@ h1,h2,h3{color:var(--ink)}
     "Your message": "ನಿಮ್ಮ ಸಂದೇಶ",
     "Send on WhatsApp": "WhatsApp ನಲ್ಲಿ ಕಳುಹಿಸಿ",
     "Tapping send opens WhatsApp with your message filled in — just press send there. Nothing is stored on this page.": "ಕಳುಹಿಸು ಸ್ಪರ್ಶಿಸಿದರೆ ನಿಮ್ಮ ಸಂದೇಶ ಭರ್ತಿಯಾಗಿ WhatsApp ತೆರೆಯುತ್ತದೆ — ಅಲ್ಲಿ ಕಳುಹಿಸು ಒತ್ತಿದರೆ ಸಾಕು. ಈ ಪುಟದಲ್ಲಿ ಏನನ್ನೂ ಸಂಗ್ರಹಿಸಲಾಗುವುದಿಲ್ಲ.",
-    "Classes 1st – 5th": "ತರಗತಿಗಳು 1 – 5",
-    "Classes 6th – 10th": "ತರಗತಿಗಳು 6 – 10",
-    "Classes 11th – 12th Support": "ತರಗತಿಗಳು 11 – 12 ಬೆಂಬಲ",
     "Occupational Therapy": "ಆಕ್ಯುಪೇಷನಲ್ ಥೆರಪಿ",
     "All Therapy Services": "ಎಲ್ಲಾ ಚಿಕಿತ್ಸಾ ಸೇವೆಗಳು",
     "Under Tungabhadra Educational Trust. Inclusive schooling, special education and specialized therapies — every child has a different learning journey; we make it meaningful and successful.": "ತುಂಗಭದ್ರಾ ಶೈಕ್ಷಣಿಕ ಟ್ರಸ್ಟ್ ಅಡಿಯಲ್ಲಿ. ಸಮಾವೇಶಿ ಶಾಲಾ ಶಿಕ್ಷಣ, ವಿಶೇಷ ಶಿಕ್ಷಣ ಮತ್ತು ವಿಶೇಷ ಚಿಕಿತ್ಸೆಗಳು — ಪ್ರತಿಯೊಂದು ಮಗುವಿನ ಕಲಿಕೆಯ ಪಯಣವೂ ವಿಭಿನ್ನ; ನಾವು ಅದನ್ನು ಅರ್ಥಪೂರ್ಣ ಮತ್ತು ಯಶಸ್ವಿಯನ್ನಾಗಿ ಮಾಡುತ್ತೇವೆ.",
@@ -1999,36 +2894,13 @@ h1,h2,h3{color:var(--ink)}
     "Reading and writing development": "ಓದು ಮತ್ತು ಬರವಣಿಗೆಯ ಬೆಳವಣಿಗೆ",
     "Numbers and basic mathematics": "ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಮೂಲಭೂತ ಗಣಿತ",
     "Environmental studies": "ಪರಿಸರ ಅಧ್ಯಯನ",
-    "Handwriting and fine motor skills": "ಕೈಬರಹ ಮತ್ತು ಸೂಕ್ಷ್ಮ ಚಲನ ಕೌಶಲಗಳು",
     "Attention and concentration": "ಗಮನ ಮತ್ತು ಏಕಾಗ್ರತೆ",
-    "Communication and social skills": "ಸಂವಹನ ಮತ್ತು ಸಾಮಾಜಿಕ ಕೌಶಲಗಳು",
     "Individual learning support": "ವೈಯಕ್ತಿಕ ಕಲಿಕಾ ಬೆಂಬಲ",
     "English and language development": "ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಭಾಷಾ ಬೆಳವಣಿಗೆ",
     "Mathematics and problem-solving": "ಗಣಿತ ಮತ್ತು ಸಮಸ್ಯೆ ಪರಿಹಾರ",
-    "Science and environmental studies": "ವಿಜ್ಞಾನ ಮತ್ತು ಪರಿಸರ ಅಧ್ಯಯನ",
     "Reading comprehension": "ಓದಿನ ಅರ್ಥಗ್ರಹಿಕೆ",
-    "Creative activities": "ಸೃಜನಾತ್ಮಕ ಚಟುವಟಿಕೆಗಳು",
     "Memory and attention development": "ಸ್ಮರಣಶಕ್ತಿ ಮತ್ತು ಗಮನದ ಬೆಳವಣಿಗೆ",
     "Social and emotional development": "ಸಾಮಾಜಿಕ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಬೆಳವಣಿಗೆ",
-    "Subject-based learning": "ವಿಷಯಾಧಾರಿತ ಕಲಿಕೆ",
-    "Mathematics and science": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ",
-    "Language and communication": "ಭಾಷೆ ಮತ್ತು ಸಂವಹನ",
-    "Logical reasoning": "ತಾರ್ಕಿಕ ಚಿಂತನೆ",
-    "Study skills": "ಅಧ್ಯಯನ ಕೌಶಲಗಳು",
-    "Confidence building": "ಆತ್ಮವಿಶ್ವಾಸ ಬೆಳೆಸುವುದು",
-    "Independent learning": "ಸ್ವತಂತ್ರ ಕಲಿಕೆ",
-    "Subject-focused education": "ವಿಷಯ-ಕೇಂದ್ರಿತ ಶಿಕ್ಷಣ",
-    "Mathematics and science support": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಬೆಂಬಲ",
-    "Language development": "ಭಾಷಾ ಬೆಳವಣಿಗೆ",
-    "Examination preparation": "ಪರೀಕ್ಷಾ ತಯಾರಿ",
-    "Time management": "ಸಮಯ ನಿರ್ವಹಣೆ",
-    "Study planning": "ಅಧ್ಯಯನ ಯೋಜನೆ",
-    "Academic confidence": "ಶೈಕ್ಷಣಿಕ ಆತ್ಮವಿಶ್ವಾಸ",
-    "Individualized remedial support": "ವೈಯಕ್ತಿಕ ಪರಿಹಾರ ಬೆಂಬಲ",
-    "Subject-specific academic support": "ವಿಷಯ-ನಿರ್ದಿಷ್ಟ ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲ",
-    "Concept clarification": "ಪರಿಕಲ್ಪನೆಗಳ ಸ್ಪಷ್ಟತೆ",
-    "Study techniques": "ಅಧ್ಯಯನ ತಂತ್ರಗಳು",
-    "Career awareness": "ವೃತ್ತಿ ಜಾಗೃತಿ",
     "Lessons are broken into achievable steps, taught with multi-sensory methods and paced to the child — so concepts are truly understood, not just covered.": "ಪಾಠಗಳನ್ನು ಸಾಧಿಸಬಹುದಾದ ಸಣ್ಣ ಹೆಜ್ಜೆಗಳಾಗಿ ವಿಭಜಿಸಿ, ಬಹು-ಇಂದ್ರಿಯ ವಿಧಾನಗಳಿಂದ ಕಲಿಸಿ, ಮಗುವಿನ ವೇಗಕ್ಕೆ ತಕ್ಕಂತೆ ನಡೆಸಲಾಗುತ್ತದೆ — ಇದರಿಂದ ಪರಿಕಲ್ಪನೆಗಳು ಕೇವಲ ಮುಗಿದುಹೋಗುವುದಿಲ್ಲ, ನಿಜವಾಗಿಯೂ ಅರ್ಥವಾಗುತ್ತವೆ.",
     "Play-based OT builds handwriting readiness, sensory processing, attention and everyday self-care skills — the foundations a child needs at school and at home.": "ಆಟದ ಮೂಲಕ ನಡೆಯುವ OT ಕೈಬರಹಕ್ಕೆ ಸಿದ್ಧತೆ, ಇಂದ್ರಿಯ ಸಂಸ್ಕರಣೆ, ಗಮನ ಮತ್ತು ದೈನಂದಿನ ಸ್ವ-ಆರೈಕೆ ಕೌಶಲಗಳನ್ನು ಬೆಳೆಸುತ್ತದೆ — ಶಾಲೆಯಲ್ಲಿ ಮತ್ತು ಮನೆಯಲ್ಲಿ ಮಗುವಿಗೆ ಬೇಕಾದ ಅಡಿಪಾಯಗಳು ಇವು.",
     "Gentle, structured physical therapy helps children build strength, balance and confident movement, with exercises families can continue at home.": "ಮೃದುವಾದ, ರಚನಾತ್ಮಕ ಫಿಸಿಯೋಥೆರಪಿ ಮಕ್ಕಳು ಶಕ್ತಿ, ಸಮತೋಲನ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸದ ಚಲನೆಯನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ; ಕುಟುಂಬಗಳು ಮನೆಯಲ್ಲೇ ಮುಂದುವರಿಸಬಹುದಾದ ವ್ಯಾಯಾಮಗಳೊಂದಿಗೆ.",
@@ -2038,7 +2910,7 @@ h1,h2,h3{color:var(--ink)}
     "The earlier support begins, the stronger the foundation. Early intervention nurtures communication, movement, play and learning skills in the youngest children.": "ಬೆಂಬಲ ಎಷ್ಟು ಬೇಗ ಆರಂಭವಾಗುತ್ತದೆಯೋ, ಅಡಿಪಾಯ ಅಷ್ಟು ಬಲವಾಗಿರುತ್ತದೆ. ಆರಂಭಿಕ ಮಧ್ಯಸ್ಥಿಕೆಯು ಅತಿ ಚಿಕ್ಕ ಮಕ್ಕಳಲ್ಲಿ ಸಂವಹನ, ಚಲನೆ, ಆಟ ಮತ್ತು ಕಲಿಕೆಯ ಕೌಶಲಗಳನ್ನು ಪೋಷಿಸುತ್ತದೆ.",
     "Targeted support for reading, writing and mathematics — including dyslexia and dysgraphia-friendly methods — that revisits gaps without pressure or stigma.": "ಓದು, ಬರವಣಿಗೆ ಮತ್ತು ಗಣಿತಕ್ಕೆ ಗುರಿ-ನಿರ್ದಿಷ್ಟ ಬೆಂಬಲ — ಡಿಸ್ಲೆಕ್ಸಿಯಾ ಮತ್ತು ಡಿಸ್ಗ್ರಾಫಿಯಾಗೆ ಸ್ನೇಹಿ ವಿಧಾನಗಳು ಸೇರಿದಂತೆ — ಒತ್ತಡ ಅಥವಾ ಕಳಂಕವಿಲ್ಲದೆ ಅಂತರಗಳನ್ನು ಮತ್ತೆ ನೋಡುತ್ತದೆ.",
     "Regular guidance sessions help families understand progress, practise strategies at home and feel confident partners in their child's journey.": "ನಿಯಮಿತ ಮಾರ್ಗದರ್ಶನ ಅವಧಿಗಳು ಕುಟುಂಬಗಳು ಪ್ರಗತಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು, ಮನೆಯಲ್ಲಿ ತಂತ್ರಗಳನ್ನು ಅಭ್ಯಾಸ ಮಾಡಲು ಮತ್ತು ತಮ್ಮ ಮಗುವಿನ ಪಯಣದಲ್ಲಿ ಆತ್ಮವಿಶ್ವಾಸದ ಪಾಲುದಾರರಾಗಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
-    "Structured coaching for Classes 6th to 12th — with a dedicated focus on 10th Std — covering concepts, homework habits and examination confidence, class by class.": "6ನೇ ತರಗತಿಯಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ ರಚನಾತ್ಮಕ ಕೋಚಿಂಗ್ — 10ನೇ ತರಗತಿಯ ಮೇಲೆ ವಿಶೇಷ ಗಮನದೊಂದಿಗೆ — ಪರಿಕಲ್ಪನೆಗಳು, ಮನೆಕೆಲಸದ ಅಭ್ಯಾಸಗಳು ಮತ್ತು ಪರೀಕ್ಷಾ ಆತ್ಮವಿಶ್ವಾಸವನ್ನು ತರಗತಿ-ತರಗತಿಯಾಗಿ ಒಳಗೊಂಡಿದೆ.",
+    "Structured coaching for Classes 2nd to 12th — covering concepts, homework habits and examination confidence, class by class.": "2ನೇ ತರಗತಿಯಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ ರಚನಾತ್ಮಕ ಕೋಚಿಂಗ್ — ಪರಿಕಲ್ಪನೆಗಳು, ಮನೆಕೆಲಸದ ಅಭ್ಯಾಸಗಳು ಮತ್ತು ಪರೀಕ್ಷಾ ಆತ್ಮವಿಶ್ವಾಸವನ್ನು ತರಗತಿ-ತರಗತಿಯಾಗಿ ಒಳಗೊಂಡಿದೆ.",
     "\"My child began looking forward to sessions. The teachers noticed his strengths first — and his confidence in class grew week by week.\"": "ನನ್ನ ಮಗು ಅವಧಿಗಳನ್ನು ಎದುರು ನೋಡಲು ಆರಂಭಿಸಿತು. ಶಿಕ್ಷಕರು ಮೊದಲು ಅವನ ಸಾಮರ್ಥ್ಯಗಳನ್ನು ಗಮನಿಸಿದರು — ಮತ್ತು ತರಗತಿಯಲ್ಲಿ ಅವನ ಆತ್ಮವಿಶ್ವಾಸ ವಾರದಿಂದ ವಾರಕ್ಕೆ ಬೆಳೆಯಿತು.",
     "Parent of a primary student": "ಪ್ರಾಥಮಿಕ ತರಗತಿಯ ವಿದ್ಯಾರ್ಥಿಯ ಪೋಷಕರು",
     "\"Therapy and studies in one place made life simpler for us. We always knew what the plan was, and what to practise at home.\"": "ಚಿಕಿತ್ಸೆ ಮತ್ತು ಅಧ್ಯಯನ ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಇರುವುದರಿಂದ ನಮ್ಮ ಜೀವನ ಸುಲಭವಾಯಿತು. ಯೋಜನೆ ಏನೆಂದು ಮತ್ತು ಮನೆಯಲ್ಲಿ ಏನು ಅಭ್ಯಾಸ ಮಾಡಬೇಕೆಂದು ನಮಗೆ ಯಾವಾಗಲೂ ತಿಳಿದಿತ್ತು.",
@@ -2052,10 +2924,6 @@ h1,h2,h3{color:var(--ink)}
     "Outdoor visit · Gate 1": "ಹೊರಾಂಗಣ ಭೇಟಿ · ಗೇಟ್ 1",
     "Life at Dheemahi — Academy Video": "ಧೀಮಾಹಿಯಲ್ಲಿನ ಜೀವನ — ಅಕಾಡೆಮಿ ವೀಡಿಯೊ",
     "Open Monday to Saturday, 10 am – 7 pm · Sunday closed": "ಸೋಮವಾರದಿಂದ ಶನಿವಾರದವರೆಗೆ ತೆರೆದಿರುತ್ತದೆ, ಬೆಳಿಗ್ಗೆ 10 – ಸಂಜೆ 7 · ಭಾನುವಾರ ರಜೆ",
-    "Nursery": "ನರ್ಸರಿ",
-    "LKG": "ಎಲ್‌ಕೆಜಿ",
-    "UKG": "ಯುಕೆಜಿ",
-    "1st Std": "1ನೇ ತರಗತಿ",
     "2nd Std": "2ನೇ ತರಗತಿ",
     "3rd Std": "3ನೇ ತರಗತಿ",
     "4th Std": "4ನೇ ತರಗತಿ",
@@ -2078,8 +2946,7 @@ h1,h2,h3{color:var(--ink)}
     "Where exactly is Dheemahi located?": "ಧೀಮಾಹಿ ನಿಖರವಾಗಿ ಎಲ್ಲಿದೆ?",
     "We are on the first floor above SBI Bank on Lingasugur Road, opposite Chetana Hospital, in Raichur. The map and a Get Directions button are in the Contact section below — or just call us and we will guide you.": "ನಾವು ರಾಯಚೂರಿನ ಲಿಂಗಸುಗೂರು ರಸ್ತೆಯಲ್ಲಿ, ಚೇತನಾ ಆಸ್ಪತ್ರೆಯ ಎದುರು, SBI ಬ್ಯಾಂಕ್‌ನ ಮೇಲಿನ ಮೊದಲ ಮಹಡಿಯಲ್ಲಿದ್ದೇವೆ. ಕೆಳಗಿನ ಸಂಪರ್ಕ ವಿಭಾಗದಲ್ಲಿ ನಕ್ಷೆ ಮತ್ತು ದಾರಿ ತಿಳಿಯುವ ಬಟನ್ ಇದೆ — ಅಥವಾ ನಮಗೆ ಕರೆ ಮಾಡಿದರೆ ನಾವೇ ದಾರಿ ಹೇಳುತ್ತೇವೆ.",
     "Which classes do you support?": "ನೀವು ಯಾವ ತರಗತಿಗಳಿಗೆ ಬೆಂಬಲ ನೀಡುತ್ತೀರಿ?",
-    "Schooling programs run from Nursery–UKG through primary and middle school, and our structured coaching and academic support covers Classes 6th to 12th, with a dedicated focus on 10th Std.": "ಶಾಲಾ ಕಾರ್ಯಕ್ರಮಗಳು ನರ್ಸರಿ–ಯುಕೆಜಿಯಿಂದ ಪ್ರಾಥಮಿಕ ಮತ್ತು ಮಾಧ್ಯಮಿಕ ಶಾಲೆಯವರೆಗೆ ನಡೆಯುತ್ತವೆ, ಮತ್ತು ನಮ್ಮ ರಚನಾತ್ಮಕ ಕೋಚಿಂಗ್ ಹಾಗೂ ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲವು 6ನೇ ತರಗತಿಯಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ — 10ನೇ ತರಗತಿಯ ಮೇಲೆ ವಿಶೇಷ ಗಮನದೊಂದಿಗೆ — ಇರುತ್ತದೆ.",
-    "We support Classes 2nd to 12th — primary, middle school and secondary schooling, with structured coaching and academic support at every stage and a dedicated focus on 10th Std.": "ನಾವು 2ನೇ ತರಗತಿಯಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ ಬೆಂಬಲ ನೀಡುತ್ತೇವೆ — ಪ್ರಾಥಮಿಕ, ಮಾಧ್ಯಮಿಕ ಮತ್ತು ಪ್ರೌಢ ಶಾಲಾ ಶಿಕ್ಷಣ, ಪ್ರತಿ ಹಂತದಲ್ಲೂ ರಚನಾತ್ಮಕ ಕೋಚಿಂಗ್ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲದೊಂದಿಗೆ, 10ನೇ ತರಗತಿಯ ಮೇಲೆ ವಿಶೇಷ ಗಮನದೊಂದಿಗೆ.",
+    "We support Classes 2nd to 12th, with structured coaching and academic support at every stage.": "ನಾವು 2ನೇ ತರಗತಿಯಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ ಬೆಂಬಲ ನೀಡುತ್ತೇವೆ — ಪ್ರತಿ ಹಂತದಲ್ಲೂ ರಚನಾತ್ಮಕ ಕೋಚಿಂಗ್ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲದೊಂದಿಗೆ.",
     "My child needs therapy more than regular classes. Can you help?": "ನನ್ನ ಮಗುವಿಗೆ ಸಾಮಾನ್ಯ ತರಗತಿಗಳಿಗಿಂತ ಚಿಕಿತ್ಸೆಯೇ ಹೆಚ್ಚು ಬೇಕಾಗಿದೆ. ನೀವು ಸಹಾಯ ಮಾಡಬಹುದೇ?",
     "Yes. Along with special education, we offer occupational therapy, speech and language therapy, physiotherapy, behaviour therapy, sensory integration, early intervention and remedial education. If you are not sure what your child needs, talk to us first — we will listen and suggest honestly.": "ಹೌದು. ವಿಶೇಷ ಶಿಕ್ಷಣದ ಜೊತೆಗೆ, ನಾವು ಆಕ್ಯುಪೇಷನಲ್ ಥೆರಪಿ, ಮಾತು ಮತ್ತು ಭಾಷಾ ಚಿಕಿತ್ಸೆ, ಫಿಸಿಯೋಥೆರಪಿ, ವರ್ತನಾ ಚಿಕಿತ್ಸೆ, ಇಂದ್ರಿಯ ಏಕೀಕರಣ, ಆರಂಭಿಕ ಮಧ್ಯಸ್ಥಿಕೆ ಮತ್ತು ಪರಿಹಾರ ಶಿಕ್ಷಣವನ್ನು ನೀಡುತ್ತೇವೆ. ನಿಮ್ಮ ಮಗುವಿಗೆ ಏನು ಬೇಕು ಎಂದು ಖಚಿತವಿಲ್ಲದಿದ್ದರೆ, ಮೊದಲು ನಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡಿ — ನಾವು ಕೇಳಿ ಪ್ರಾಮಾಣಿಕವಾಗಿ ಸೂಚಿಸುತ್ತೇವೆ.",
     "How do we take admission?": "ಪ್ರವೇಶ ಹೇಗೆ ಪಡೆಯುವುದು?",
@@ -2092,6 +2959,8 @@ h1,h2,h3{color:var(--ink)}
     "Call Us": "ಕರೆ ಮಾಡಿ",
     "Visit Us": "ನಮ್ಮನ್ನು ಭೇಟಿ ಮಾಡಿ",
     "Explore Our Therapies": "ನಮ್ಮ ಚಿಕಿತ್ಸೆಗಳನ್ನು ಅನ್ವೇಷಿಸಿ",
+    "Tap a therapy above to see what it involves.": "ಅದು ಏನನ್ನು ಒಳಗೊಂಡಿದೆ ಎಂದು ನೋಡಲು ಮೇಲಿನ ಯಾವುದೇ ಚಿಕಿತ್ಸೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿ.",
+    "View Full Details ↓": "ಪೂರ್ಣ ವಿವರಗಳನ್ನು ನೋಡಿ ↓",
     "Speech Therapy": "ಮಾತು ಚಿಕಿತ್ಸೆ",
     "Physiotherapy": "ಫಿಸಿಯೋಥೆರಪಿ",
     "Sensory Integration": "ಇಂದ್ರಿಯ ಏಕೀಕರಣ",
@@ -2101,6 +2970,19 @@ h1,h2,h3{color:var(--ink)}
     "Small Groups, Personal Attention": "ಸಣ್ಣ ಗುಂಪುಗಳು, ವೈಯಕ್ತಿಕ ಗಮನ",
     "Focused classroom learning at Dheemahi": "ಧೀಮಾಹಿಯಲ್ಲಿ ಏಕಾಗ್ರತೆಯ ತರಗತಿ ಕಲಿಕೆ",
     "Classes 2nd to 12th": "2ನೇ ತರಗತಿಯಿಂದ 12ನೇ ತರಗತಿವರೆಗೆ",
+    "Faculty": "ಶಿಕ್ಷಕವರ್ಗ",
+    "Our Faculty": "ನಮ್ಮ ಶಿಕ್ಷಕವರ್ಗ",
+    "Meet Our Faculty": "ನಮ್ಮ ಶಿಕ್ಷಕವರ್ಗವನ್ನು ಭೇಟಿ ಮಾಡಿ",
+    "The therapists, special educators and teachers who work with your child every day at Dheemahi.": "ಧೀಮಾಹಿಯಲ್ಲಿ ಪ್ರತಿದಿನ ನಿಮ್ಮ ಮಗುವಿನೊಂದಿಗೆ ಕೆಲಸ ಮಾಡುವ ಚಿಕಿತ್ಸಕರು, ವಿಶೇಷ ಶಿಕ್ಷಕರು ಮತ್ತು ಶಿಕ್ಷಕರು.",
+    "Education": "ಶಿಕ್ಷಣ",
+    "Experience": "ಅನುಭವ",
+    "Head of the Institute · DTLA": "ಸಂಸ್ಥೆಯ ಮುಖ್ಯಸ್ಥರು · DTLA",
+    "Building strong academic foundations and independent learning through personalised teaching, activity-based education and structured practice — always with individual attention, and with confidence in reading, writing, numbers and communication at the centre.": "ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಬೋಧನೆ, ಚಟುವಟಿಕೆ ಆಧಾರಿತ ಶಿಕ್ಷಣ ಮತ್ತು ರಚನಾತ್ಮಕ ಅಭ್ಯಾಸದ ಮೂಲಕ ಬಲವಾದ ಶೈಕ್ಷಣಿಕ ಅಡಿಪಾಯ ಮತ್ತು ಸ್ವತಂತ್ರ ಕಲಿಕೆಯನ್ನು ನಿರ್ಮಿಸುವುದು — ಯಾವಾಗಲೂ ವೈಯಕ್ತಿಕ ಗಮನದೊಂದಿಗೆ, ಮತ್ತು ಓದು, ಬರವಣಿಗೆ, ಸಂಖ್ಯೆಗಳು ಹಾಗೂ ಸಂವಹನದಲ್ಲಿ ಆತ್ಮವಿಶ್ವಾಸವೇ ಕೇಂದ್ರಬಿಂದುವಾಗಿ.",
+    "English and language skills": "ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಭಾಷಾ ಕೌಶಲಗಳು",
+    "Reading, writing and comprehension": "ಓದು, ಬರವಣಿಗೆ ಮತ್ತು ಗ್ರಹಿಕೆ",
+    "Numbers and mathematics": "ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಗಣಿತ",
+    "Science and environmental studies": "ವಿಜ್ಞಾನ ಮತ್ತು ಪರಿಸರ ಅಧ್ಯಯನ",
+    "Handwriting and fine motor skills": "ಕೈಬರಹ ಮತ್ತು ಸೂಕ್ಷ್ಮ ಚಲನ ಕೌಶಲಗಳು",
     "Therapy and schooling under one roof": "ಚಿಕಿತ್ಸೆ ಮತ್ತು ಶಾಲಾ ಶಿಕ್ಷಣ ಒಂದೇ ಸೂರಿನಡಿ",
     "Personal attention for every child": "ಪ್ರತಿ ಮಗುವಿಗೂ ವೈಯಕ್ತಿಕ ಗಮನ",
     "Group Activities": "ಗುಂಪು ಚಟುವಟಿಕೆಗಳು",
